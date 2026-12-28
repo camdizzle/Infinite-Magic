@@ -56,3 +56,31 @@ jobs:
             echo "::error::dist is out of date. Run 'npm run build' and commit dist."
             exit 1
           fi
+
+  deploy:
+    name: Deploy to Plesk
+    needs: [unit, browser, pages]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: deploy
+    env:
+      SITE: https://infinitemagic.camwow.tv
+      # Tells Plesk to pull main and publish it. It cannot publish anything else.
+      DEPLOY_URL: https://camwow.tv:8443/modules/git/public/web-hook.php?uuid=2f8157b5-e782-7ae1-e01d-8d1a067f7f19
+    steps:
+      - uses: actions/checkout@v5
+      - name: Ask Plesk to pull and publish
+        run: curl --fail --show-error --silent --max-time 60 --request POST "$DEPLOY_URL"
+      - name: Wait for the live site to show this version
+        run: |
+          script=$(grep -o 'assets/index-[^"]*\.js' dist/index.html)
+          for attempt in $(seq 18); do
+            if curl --silent --max-time 10 "$SITE/" | grep -qF "$script"; then
+              echo "The new pages are live."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Plesk was told to deploy, but the live site still shows the old pages."
+          exit 1
