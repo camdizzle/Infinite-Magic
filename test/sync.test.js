@@ -107,3 +107,13 @@ for (const [name, options] of Object.entries(bad)) {
     assert.deepEqual(readdirSync(dir), ['combos.db']);
   });
 }
+
+// Commander Spellbook labels its file as compressed for transfer, so fetch
+// unzips it before we see it.
+test('accepts downloads that arrive already unzipped', async () => {
+  const dir = tempDir();
+  const { fetchImpl } = fakeFetch({ variants: VARIANTS, cards: CARDS });
+  assert.deepEqual(await sync({ dir, fetchImpl, ...SMALL }), { updated: true });
+});
+test('rejects a download that is neither', () =>
+  assert.rejects(sync({ dir: tempDir(), fetchImpl: fakeFetch({ variants: Buffer.from('<html>') }).fetchImpl, ...SMALL })));

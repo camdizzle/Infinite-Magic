@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, renameSync, rmSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { Readable } from 'node:stream';
+import { Readable, pipeline } from 'node:stream';
 import { fileURLToPath } from 'node:url';
 import { createGunzip } from 'node:zlib';
 import { DatabaseSync } from 'node:sqlite';
@@ -13,6 +13,21 @@ const CARDS_INFO_URL = 'https://api.scryfall.com/bulk-data/default-cards';
 const DOWNLOAD_TIMEOUT_MS = 10 * 60 * 1000;
 
 export const DB_FILE = 'combos.db';
+
+// Commander Spellbook marks its .gz file as compressed for transfer, so fetch has
+// already unzipped it. Scryfall does not. The first two bytes tell them apart.
+async function* unzipped(source) {
+  const chunks = source[Symbol.asyncIterator]();
+  const first = await chunks.next();
+  if (first.done) return;
+  const all = (async function* () {
+    yield first.value;
+    yield* chunks;
+  })();
+  const isGzip = first.value[0] === 0x1f && first.value[1] === 0x8b;
+  // The iterator reports failures; pipeline only needs a callback to exist.
+  yield* isGzip ? pipeline(Readable.from(all), createGunzip(), () => {}) : all;
+}
 
 function savedVersion(path) {
   if (!existsSync(path)) return null;
@@ -33,11 +48,8 @@ export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCard
     if (!response.ok) throw new Error(`${new URL(url).host} answered ${response.status}`);
     return response;
   };
-  const unzipped = async (url) => {
-    const source = Readable.fromWeb((await request(url)).body);
-    const gunzip = createGunzip();
-    source.on('error', (error) => gunzip.destroy(error));
-    return source.pipe(gunzip);
+  const download = async function* (url) {
+    yield* unzipped(Readable.fromWeb((await request(url)).body));
   };
 
   mkdirSync(dir, { recursive: true });
@@ -50,17 +62,10 @@ export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCard
   if (etag && savedVersion(live) === wanted) return { updated: false };
 
   rmSync(temp, { force: true });
-  const opened = [];
   try {
-    const cards = await unzipped(cardsUrl);
-    opened.push(cards);
-    // Requested only when needed, so it does not sit idle while cards load.
-    const variants = Readable.from((async function* () {
-      const stream = await unzipped(COMBOS_URL);
-      opened.push(stream);
-      yield* stream;
-    })());
-    const counts = await buildDb(temp, { variants, cards }, {
+    // Each download starts only when buildDb begins reading it.
+    const files = { cards: download(cardsUrl), variants: download(COMBOS_URL) };
+    const counts = await buildDb(temp, files, {
       version: wanted, updatedAt: new Date().toISOString(),
     });
     if (counts.combos < minCombos) throw new Error(`only ${counts.combos} combos found`);
@@ -68,7 +73,6 @@ export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCard
     renameSync(temp, live);
     return { updated: true };
   } finally {
-    for (const stream of opened) stream.destroy();
     rmSync(temp, { force: true });
   }
 }
