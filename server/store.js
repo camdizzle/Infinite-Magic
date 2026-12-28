@@ -89,6 +89,10 @@ export function openStore(path) {
       SELECT u.combo_id FROM owned JOIN combo_card u ON u.oracle_id = owned.id
       JOIN combo x ON x.id = u.combo_id
       GROUP BY u.combo_id HAVING COUNT(*) >= x.card_count - 1`)),
+    byName: db.prepare(`
+      SELECT k.oracle_id AS oracleId, k.name FROM card_name n JOIN card k ON k.oracle_id = n.oracle_id
+      WHERE n.norm = ?
+      ORDER BY (SELECT COUNT(*) FROM combo_card cc WHERE cc.oracle_id = k.oracle_id) DESC LIMIT 1`),
     meta: db.prepare('SELECT value FROM meta WHERE key = ?'),
   };
 
@@ -138,6 +142,17 @@ export function openStore(path) {
   return {
     suggest(text) {
       return sql.suggest.all({ q: normalizeName(text) }).map(({ oracleId, name }) => ({ oracleId, name }));
+    },
+    // When two cards share a name, the one used in more combos wins.
+    matchNames(names) {
+      const matched = new Map();
+      const unmatched = new Set();
+      for (const name of names) {
+        const card = sql.byName.get(normalizeName(name).replace(/ \/ /, ' // '));
+        if (card) matched.set(card.oracleId, { ...card });
+        else unmatched.add(name);
+      }
+      return { matched: [...matched.values()], unmatched: [...unmatched] };
     },
     card: (oracleId) => toCard(oracleId),
     combos(oracleId, view) {
