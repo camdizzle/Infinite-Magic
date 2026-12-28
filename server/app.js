@@ -5,6 +5,8 @@ import { parseView } from './view.js';
 
 const MAX_CARDS = 5000;
 
+const startedAt = new Date().toISOString();
+
 export function createApp({ getStore, distDir }) {
   const app = express();
   app.disable('x-powered-by');
@@ -13,7 +15,8 @@ export function createApp({ getStore, distDir }) {
 
   api.get('/status', (req, res) => {
     const store = getStore();
-    res.json({ ready: Boolean(store), updatedAt: store?.updatedAt() ?? null });
+    // startedAt lets the deploy check see that the app has restarted.
+    res.json({ ready: Boolean(store), updatedAt: store?.updatedAt() ?? null, startedAt });
   });
 
   api.use((req, res, next) => {

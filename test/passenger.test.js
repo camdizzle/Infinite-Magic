@@ -37,7 +37,8 @@ test('starts the way Plesk starts it', async () => {
       once(child, 'exit').then(() => assert.fail(errors)),
     ]);
     const status = await (await fetch(`http://127.0.0.1:${port}/api/status`)).json();
-    assert.deepEqual(status, { ready: true, updatedAt: 'today' });
+    assert.equal(status.ready, true);
+    assert.equal(status.updatedAt, 'today');
   } finally {
     child.kill();
     lock.close();

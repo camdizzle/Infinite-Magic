@@ -36,8 +36,12 @@ after(() => servers.forEach((s) => s.close()));
 const ALTAR = oracleIdOf("Ashnod's Altar");
 
 test('status', async () => {
-  assert.deepEqual((await call('/api/status')).body, { ready: true, updatedAt: 'today' });
-  assert.deepEqual((await callLoading('/api/status')).body, { ready: false, updatedAt: null });
+  const { startedAt, ...status } = (await call('/api/status')).body;
+  assert.deepEqual(status, { ready: true, updatedAt: 'today' });
+  assert.ok(Math.abs(Date.now() - Date.parse(startedAt)) < 60000, 'says when the app started');
+  const loading = (await callLoading('/api/status')).body;
+  assert.equal(loading.ready, false);
+  assert.equal(loading.updatedAt, null);
 });
 test('suggest needs two letters', async () => {
   assert.equal((await call('/api/cards/suggest?q=ashnod')).body[0].oracleId, ALTAR);
