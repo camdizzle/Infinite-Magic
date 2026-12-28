@@ -3,7 +3,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createApp } from './app.js';
 import { openStore } from './store.js';
-import { DB_FILE } from './sync.js';
+import { DB_FILE, readMeta } from './sync.js';
 import { startUpdates } from './updates.js';
 
 const dir = resolve(process.env.DATA_DIR || 'data');
@@ -22,6 +22,9 @@ function runSync() {
   });
 }
 
-const { getStore } = startUpdates({ open: () => openStore(join(dir, DB_FILE)), runSync });
+const file = join(dir, DB_FILE);
+const { getStore } = startUpdates({
+  open: () => openStore(file), savedAt: () => readMeta(file, 'updatedAt'), runSync,
+});
 const distDir = fileURLToPath(new URL('../dist', import.meta.url));
 createApp({ getStore, distDir }).listen(port, () => console.log(`Listening on http://localhost:${port}`));

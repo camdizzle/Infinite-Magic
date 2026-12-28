@@ -1,7 +1,10 @@
-const HOUR = 60 * 60 * 1000;
+const MINUTE = 60 * 1000;
+const HOUR = 60 * MINUTE;
 
-// Keeps the newest data open: whatever is saved now, then each update.
-export function startUpdates({ open, runSync, setTimer = setTimeout, log = console.log }) {
+// Keeps the newest data open: whatever is saved now, then each update, whether
+// this copy of the app made it or another one did. `savedAt` tells when the
+// data on disk was made, or null.
+export function startUpdates({ open, savedAt, runSync, setTimer = setTimeout, log = console.log }) {
   let store = null;
   try {
     store = open();
@@ -12,8 +15,10 @@ export function startUpdates({ open, runSync, setTimer = setTimeout, log = conso
   async function update() {
     let wait = 24 * HOUR;
     try {
-      const result = await runSync();
-      if (!store || result?.updated !== false) {
+      const { busy } = await runSync();
+      if (busy) wait = MINUTE;
+      const saved = savedAt();
+      if (saved && saved !== store?.updatedAt()) {
         const next = open();
         store?.close();
         store = next;

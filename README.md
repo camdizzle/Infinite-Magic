@@ -36,11 +36,35 @@ Behind a proxy, also set `NODE_USE_ENV_PROXY=1`.
 
 It needs a server that stays running, about 700 MB of free disk and 512 MB of
 memory. The database is about 300 MB, and each daily update builds a new copy
-before replacing the old one. Run a single copy of the app per data folder.
+before replacing the old one. Several copies of the app can share a data
+folder; only one updates it at a time.
 Static-only hosting will not work.
 The app pauses for about two seconds when it loads new data, once a day.
 
 If an update fails, the previous data stays in use and it tries again in an hour.
+
+### Plesk
+
+The built pages in `dist` are part of the repository, so Plesk never has to build
+them. After changing anything in `client`, run `npm run build` and commit `dist`.
+
+1. Create a subdomain for the app.
+2. On its **Git** page, add this repository and deploy the `main` branch to the
+   subdomain's folder.
+3. On its **Node.js** page, set:
+   - Node.js version: 22.13 or newer
+   - Application mode: production
+   - Application root: the folder from step 2
+   - Document root: the `dist` folder inside the application root. Never use the
+     application root itself, which would let visitors download the database.
+   - Application startup file: `passenger.cjs`
+4. Click **NPM install**, then **Restart App**.
+5. Open the site. It says the data is loading for the first minute or so.
+
+To update later: pull in **Git**, click **NPM install**, then **Restart App**.
+
+Plesk may stop the app when nobody is using it. The next visitor then waits a few
+seconds, and the data is updated when the app starts again.
 
 ## Before launch
 
