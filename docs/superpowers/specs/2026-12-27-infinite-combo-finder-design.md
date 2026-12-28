@@ -149,7 +149,7 @@ These are proposals, not decisions the owner has stated:
   Tracker.
 - Data in one SQLite file, using the version built into Node, so nothing has to
   be compiled. **This needs Node 22.13 or newer.**
-- Hosting is undecided. It needs a server that stays running, about 500 MB of
+- Hosting is undecided. It needs a server that stays running, about 700 MB of
   free disk and 512 MB of memory. Static-only hosting will not work.
 
 ### Daily update
@@ -157,9 +157,9 @@ These are proposals, not decisions the owner has stated:
 A separate process downloads both files, builds a new database next to the old
 one, checks it, then swaps it in. If any step fails the old one stays.
 
-Measured on 2026-12-27 for the combo part: 36 MB download, 830 MB unpacked,
-130,850 usable combos, 9 seconds, 133 MB of memory, 146 MB database. The
-busiest card's price lookup took 27 ms. The file must be read as a stream,
+Measured on 2026-12-28 for the finished update: 92 MB downloaded, 130,849 usable
+combos, 17 seconds, 163 MB of memory, 293 MB database. The busiest card's lookup
+took 33 ms. The file must be read as a stream,
 since it is too large to load as one piece of text.
 
 ### Outside sources
