@@ -49,3 +49,10 @@ test('a failed update keeps the old data and retries in an hour', async () => {
   assert.equal(updates.getStore().id, 2);
   assert.equal(timers[1].ms, 24 * HOUR);
 });
+test('unchanged data is not loaded again', async () => {
+  const { updates, timers, closed } = setup({ results: [{ updated: false }], openable: () => true });
+  await settle();
+  assert.equal(updates.getStore().id, 1);
+  assert.deepEqual(closed, []);
+  assert.equal(timers[0].ms, 24 * HOUR);
+});

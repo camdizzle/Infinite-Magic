@@ -197,6 +197,20 @@ test('owned cards: open-ended pieces are kept so the page can flag them', () => 
   const { complete } = store.ownedCombos(parseView({ owned: [ALTAR, oracleIdOf('Mikaeus, the Unhallowed')] }));
   assert.ok(complete.groups[0].combos.some((c) => c.pieces.length > 0));
 });
+test('owned cards: an unpriced card you own does not hide the cost to finish', () => {
+  const { missingOne } = unpriced.ownedCombos(parseView({ owned: [BALLISTA] }));
+  const combo = missingOne.groups[0].combos.find((c) => c.id === '1274-3693');
+  assert.equal(combo.price, null);
+  assert.equal(combo.missingPrice, unpriced.card(HELIOD).price);
+});
+test('owned cards: a missing unpriced card has an unknown cost', () => {
+  const { missingOne } = unpriced.ownedCombos(parseView({ owned: [HELIOD] }));
+  const damage = missingOne.groups.find((g) => g.id === 'damage');
+  assert.equal(damage.combos.at(-1).id, '1274-3693');
+  assert.equal(damage.combos.at(-1).missingPrice, null);
+});
+test('owned cards: unknown ids are ignored', () =>
+  assert.equal(store.ownedCombos(parseView({ owned: ['nope'] })).missingOne.unfilteredTotal, 0));
 test('owned cards: filters apply', () => {
   const view = parseView({ owned: [HELIOD, FEEDER], colors: 'W' });
   assert.equal(store.ownedCombos(view).complete.total, 0);

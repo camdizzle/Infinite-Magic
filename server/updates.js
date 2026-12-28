@@ -12,10 +12,12 @@ export function startUpdates({ open, runSync, setTimer = setTimeout, log = conso
   async function update() {
     let wait = 24 * HOUR;
     try {
-      await runSync();
-      const next = open();
-      store?.close();
-      store = next;
+      const result = await runSync();
+      if (!store || result?.updated !== false) {
+        const next = open();
+        store?.close();
+        store = next;
+      }
     } catch (error) {
       log(`Combo data update failed, trying again in an hour: ${error.message}`);
       wait = HOUR;

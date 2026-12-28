@@ -87,6 +87,15 @@ test('answers "loading" before the first update finishes', async () => {
   }
   assert.equal((await callLoading('/api/owned/combos', { owned: [] })).status, 503);
 });
+test('a malformed address gets a plain answer without server details', async () => {
+  const base = `http://127.0.0.1:${servers[0].address().port}`;
+  for (const path of ['/%E0%A4%A', '/api/cards/%E0%A4%A']) {
+    const response = await fetch(base + path);
+    const text = await response.text();
+    assert.equal(response.status, 400);
+    assert.doesNotMatch(text, /node_modules|\.js|\bat /);
+  }
+});
 test('unknown addresses', async () => {
   assert.deepEqual(await call('/api/nope'), { status: 404, body: { error: 'not found' } });
   const page = await call('/card/abc');
