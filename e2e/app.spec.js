@@ -1,5 +1,8 @@
+import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
 import { oracleIdOf } from '../test/helpers.js';
+
+const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url)));
 
 const ALTAR = `/card/${oracleIdOf("Ashnod's Altar")}`;
 const HELIOD = `/card/${oracleIdOf('Heliod, Sun-Crowned')}`;
@@ -31,6 +34,11 @@ test('search says when nothing matches', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('combobox', { name: 'Search for a card' }).fill('zzzz');
   await expect(page.getByText('No cards found')).toBeVisible();
+});
+
+test('the footer shows which version is live', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('contentinfo')).toContainText(`Version ${version}`);
 });
 
 test('Enter waits for the results of what was typed', async ({ page }) => {
