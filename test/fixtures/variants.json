@@ -1,0 +1,8775 @@
+{
+"timestamp": "2026-12-27T02:12:12+00:00",
+"version": "7.7.3",
+"variants": [
+{
+"id": "1580-2034-4871",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 4871,
+"name": "Pitiless Plunderer",
+"oracleId": "a784481f-eccb-4112-bb38-04a659319660",
+"spoiler": false,
+"typeLine": "Creature — Human Pirate"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1580,
+"name": "Reassembling Skeleton",
+"oracleId": "9dbc3530-b278-4c8d-b2cc-a09dfac9d5e5",
+"spoiler": false,
+"typeLine": "Creature — Skeleton Warrior"
+},
+"zoneLocations": [
+"G"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "B",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Reassembling Skeleton, adding {C}{C}.\nWhen Reassembling Skeleton dies, Pitiless Plunderer triggers, creating a Treasure token.\nActivate the Treasure token by tapping and sacrificing it, adding {B}.\nActivate Reassembling Skeleton by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
+"notes": "",
+"popularity": 70360,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "628-2034--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 628,
+"name": "Mikaeus, the Unhallowed",
+"oracleId": "5d27c63e-d1ef-48af-b51d-01ebc6daeac9",
+"spoiler": false,
+"typeLine": "Legendary Creature — Zombie Cleric"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "B",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the creature with persist, adding {C}{C}.\nWhen that creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.\nActivate Ashnod's Altar by sacrificing the persist creature, adding {C}{C}.\nWhen the persist creature dies, its undying ability triggers, returning it from your graveyard to the battlefield with a +1/+1 counter on it.\nRepeat.",
+"notes": "",
+"popularity": 50019,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2577-4871",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2577,
+"name": "Gravecrawler",
+"oracleId": "09ff28b1-b6c9-48e6-b12e-2f0e644f709f",
+"spoiler": false,
+"typeLine": "Creature — Zombie"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 4871,
+"name": "Pitiless Plunderer",
+"oracleId": "a784481f-eccb-4112-bb38-04a659319660",
+"spoiler": false,
+"typeLine": "Creature — Human Pirate"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "B",
+"manaNeeded": "",
+"easyPrerequisites": "You control an additional Zombie.",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Gravecrawler, adding {C}{C}.\nWhen Gravecrawler dies, Pitiless Plunderer triggers, creating a Treasure token.\nActivate the Treasure token by tapping and sacrificing it, adding {B}.\nCast Gravecrawler from your graveyard by paying {B}.\nRepeat.",
+"notes": "",
+"popularity": 45538,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2018-2034--73",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2018,
+"name": "Luminous Broodmoth",
+"oracleId": "28c7c816-07e7-42fb-923c-bf149ba28b38",
+"spoiler": false,
+"typeLine": "Creature — Insect"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 73,
+"name": "Creature with Persist or Undying",
+"scryfallQuery": "t:creature (keyword:persist or keyword:undying)",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28t%3Acreature+%28keyword%3Apersist+or+keyword%3Aundying%29%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "W",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist or undying creature, adding {C}{C}.\nWhen the creature dies, its persist or undying ability triggers if it doesn't have a -1/-1 counter or +1/+1 counter on it respectively, and Luminous Broodmoth triggers if the creature didn't have flying.\nResolve the persist or undying trigger, if applicable, returning the creature from your graveyard to the battlefield with either a -1/-1 counter or a +1/+1 counter on it.\nResolve the Luminous Broodmoth trigger, if applicable, returning the creature from your graveyard to the battlefield with a flying counter on it if the creature is still in your graveyard.\nRepeat.",
+"notes": "You must choose a persist or undying creature that does not have flying - otherwise the Luminous Broodmoth triggers do not occur.",
+"popularity": 34036,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-5003--73",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 5003,
+"name": "Nim Deathmantle",
+"oracleId": "66d41377-626d-4ae6-ba86-17bf0c8b3362",
+"spoiler": false,
+"typeLine": "Artifact — Equipment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 73,
+"name": "Creature with Persist or Undying",
+"scryfallQuery": "t:creature (keyword:persist or keyword:undying)",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28t%3Acreature+%28keyword%3Apersist+or+keyword%3Aundying%29%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "C",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist or undying creature, adding {C}{C}.\nWhen the persist or undying creature dies, its persist or undying ability and Nim Deathmantle trigger.\nResolve the Nim Deathmantle trigger, choosing not to pay.\nResolve the creature's trigger, returning it from your graveyard to the battlefield with a +1/+1 or -1/-1 counter on it.\nActivate Ashnod's Altar by sacrificing the persist or undying creature, adding {C}{C}.\nWhen the persist or undying creature dies, Nim Deathmantle triggers, causing you to pay {4} to return the persist or undying creature from your graveyard to the battlefield.\nRepeat.",
+"notes": "",
+"popularity": 32273,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": true,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2744--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2744,
+"name": "Cathars' Crusade",
+"oracleId": "cc65ac73-5bef-4ecb-ad8e-39199084c027",
+"spoiler": false,
+"typeLine": "Enchantment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "without a -1/-1 counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2285,
+"name": "Infinite +1/+1 counters on most creatures you control",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "W",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist creature.\nWhen the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.\nWhen the persist creature enters, Cathars' Crusade triggers, putting a +1/+1 counter on each creature you control.\nRepeat",
+"notes": "",
+"popularity": 28078,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "777-1020-2034-2866",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2866,
+"name": "Scrap Trawler",
+"oracleId": "164f3f85-21fc-40b7-9871-4f303ba98428",
+"spoiler": false,
+"typeLine": "Artifact Creature — Construct"
+},
+"zoneLocations": [
+"G"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1020,
+"name": "Myr Retriever",
+"oracleId": "d07d3be3-f69d-4484-8467-cffd43871788",
+"spoiler": false,
+"typeLine": "Artifact Creature — Myr"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 777,
+"name": "Foundry Inspector",
+"oracleId": "18f22960-87ec-43cd-82ea-ec5cabf49ad3",
+"spoiler": false,
+"typeLine": "Artifact Creature — Construct"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 2408,
+"name": "Infinite artifact ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2409,
+"name": "Infinite artifact LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2419,
+"name": "Infinite artifact sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "C",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Myr Retriever, adding {C}{C}.\nWhen Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.\nCast Scrap Trawler by paying its mana cost, which is reduced by Foundry Inspector.\nActivate Ashnod's Altar by sacrificing Scrap Trawler, adding {C}{C}.\nWhen Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.\nCast Myr Retriever by paying its mana cost, which is reduced by Foundry Inspector.\nRepeat.",
+"notes": "",
+"popularity": 21394,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2376--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2376,
+"name": "Rhythm of the Wild",
+"oracleId": "acfa77fd-3610-4f12-9c3c-bd860ce91700",
+"spoiler": false,
+"typeLine": "Enchantment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "without a -1/-1 counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "RG",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist creature.\nWhen the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to Rhythm of the Wild.\nRepeat.",
+"notes": "",
+"popularity": 20087,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2452-2577",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2577,
+"name": "Gravecrawler",
+"oracleId": "09ff28b1-b6c9-48e6-b12e-2f0e644f709f",
+"spoiler": false,
+"typeLine": "Creature — Zombie"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2452,
+"name": "Rooftop Storm",
+"oracleId": "6835bf6d-7197-481b-ac26-276ce363b4ad",
+"spoiler": false,
+"typeLine": "Enchantment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "UB",
+"manaNeeded": "",
+"easyPrerequisites": "You control at least one additional Zombie.",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Gravecrawler.\nCast Gravecrawler from your graveyard by paying {0}.\nRepeat.",
+"notes": "",
+"popularity": 19743,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-3139--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 3139,
+"name": "The Great Henge",
+"oracleId": "78427103-9543-41fb-b6d4-72963fe87275",
+"spoiler": false,
+"typeLine": "Legendary Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "G",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist creature, adding {C}{C}.\nThe sacrificed creature's persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.\nThe Great Henge triggers, putting a +1/+1 counter on the persist creature and causing you to draw a card.\nThe -1/-1 and +1/+1 counters are removed as a state-based action.\nRepeat.",
+"notes": "",
+"popularity": 18462,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-4321-5777",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 5777,
+"name": "Camellia, the Seedmiser",
+"oracleId": "312c7a7b-2084-42b0-9b13-0a6d3e43a73d",
+"spoiler": false,
+"typeLine": "Legendary Creature — Squirrel Warlock"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 4321,
+"name": "Peregrin Took",
+"oracleId": "188da0ad-8524-4fb2-915e-1876dc9df89f",
+"spoiler": false,
+"typeLine": "Legendary Creature — Halfling Citizen"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2287,
+"name": "Infinite +1/+1 counters on certain creatures",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+}
+],
+"identity": "BG",
+"manaNeeded": "{2}",
+"easyPrerequisites": "",
+"notablePrerequisites": "You control at least one Food.",
+"description": "Activate Camellia by paying {2} and sacrificing a Food.\nCamellia triggers, creating a 1/1 Squirrel creature token and a Food artifact token.\nResolve the Camellia ability from step 1, putting a +1/+1 counter on each other Squirrel you control.\nActivate Ashnod's Altar by sacrificing the Squirrel token, adding {C}{C}.\nRepeat.",
+"notes": "",
+"popularity": 17127,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-5776-5777",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 5776,
+"name": "Ygra, Eater of All",
+"oracleId": "62511d43-8eaf-405a-9c81-7bd593d3a01e",
+"spoiler": false,
+"typeLine": "Legendary Creature — Elemental Cat"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 5777,
+"name": "Camellia, the Seedmiser",
+"oracleId": "312c7a7b-2084-42b0-9b13-0a6d3e43a73d",
+"spoiler": false,
+"typeLine": "Legendary Creature — Squirrel Warlock"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2244,
+"name": "Infinite +1/+1 counters on a creature",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2287,
+"name": "Infinite +1/+1 counters on certain creatures",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+}
+],
+"identity": "BG",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "You control at least one additional creature.",
+"description": "Activate Ashnod's Altar by sacrificing any other creature, adding {C}{C}.\nBecause the creature is a Food due to Ygra, when it dies, Camellia and Ygra trigger.\nResolve the Ygra trigger, putting two +1/+1 counters on it.\nResolve the Camellia trigger, creating a 1/1 Squirrel creature token.\nRepeat.",
+"notes": "If you have mana available, you may instead sacrifice the creatures using Camellia's ability.",
+"popularity": 14846,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "345-2034--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 345,
+"name": "Metallic Mimic",
+"oracleId": "1f91297a-ec2b-4ea8-9198-aa1daac20ff8",
+"spoiler": false,
+"typeLine": "Artifact Creature — Shapeshifter"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "with a type chosen that matches a type of the persist creature",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "without a -1/-1 counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "C",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist creature.\nWhen the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to Metallic Mimic.\nRepeat.",
+"notes": "",
+"popularity": 13478,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2590-5776",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 5776,
+"name": "Ygra, Eater of All",
+"oracleId": "62511d43-8eaf-405a-9c81-7bd593d3a01e",
+"spoiler": false,
+"typeLine": "Legendary Creature — Elemental Cat"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2590,
+"name": "Experimental Confectioner",
+"oracleId": "87f82d15-5b6b-400f-8a15-d45a2a735f7d",
+"spoiler": false,
+"typeLine": "Creature — Human Peasant"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2244,
+"name": "Infinite +1/+1 counters on a creature",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+}
+],
+"identity": "BG",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "You control at least one additional creature",
+"description": "Activate Ashnod's Altar by sacrificing another creature, adding {C}{C}.\nWhen the creature dies as a Food due to Ygra, Experimental Confectioner's second ability triggers, causing you to create a 1/1 Rat creature token.\nRepeat.",
+"notes": "",
+"popularity": 12190,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "67-2034-4681",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 4681,
+"name": "Karmic Guide",
+"oracleId": "8c31fec9-e4b3-4761-990e-7be38eb05604",
+"spoiler": false,
+"typeLine": "Creature — Angel Spirit"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 67,
+"name": "Reveillark",
+"oracleId": "1be13ede-98f8-497e-800c-03e5802932b3",
+"spoiler": false,
+"typeLine": "Creature — Elemental"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2380,
+"name": "Infinite recursion of creature cards with power 2 or less",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "W",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Karmic Guide.\nActivate Ashnod's Altar by sacrificing Reveillark.\nWhen Reveillark dies, it triggers, returning Karmic Guide and up to one other creature with power 2 or less from your graveyard to the battlefield.\nWhen Karmic Guide enters the battlefield, it triggers, returning Reveillark from your graveyard to the battlefield.\nRepeat.",
+"notes": "",
+"popularity": 11539,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": true,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2131--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2131,
+"name": "Thran Vigil",
+"oracleId": "01c179aa-533e-47e1-b6e5-c35587a39680",
+"spoiler": false,
+"typeLine": "Enchantment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "B",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the creature with persist.\nWhen that creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.\nThran Vigil triggers, putting a +1/+1 counter on that creature.\nRemove a +1/+1 counter and a -1/-1 counter from that creature as a state-based action.\nRepeat.",
+"notes": "",
+"popularity": 11170,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2850--71",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2850,
+"name": "Ivy Lane Denizen",
+"oracleId": "a5da5ad6-4ed2-4041-a983-76a8c87fa109",
+"spoiler": false,
+"typeLine": "Creature — Elf Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 71,
+"name": "Green Persist Creature",
+"scryfallQuery": "keyword:persist t:creature c:g",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature+c%3Ag%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "G",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the creature with persist, adding {2}.\nThe persist ability triggers, returning that creature to the battlefield with a -1/-1 counter.\nIvy Lane Denizen triggers, putting a +1/+1 counter on the persist creature.\nRepeat.",
+"notes": "",
+"popularity": 11161,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": true,
+"pauperCommander": true,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": true
+}
+},
+{
+"id": "1020-2034-2146-2866",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2866,
+"name": "Scrap Trawler",
+"oracleId": "164f3f85-21fc-40b7-9871-4f303ba98428",
+"spoiler": false,
+"typeLine": "Artifact Creature — Construct"
+},
+"zoneLocations": [
+"G"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1020,
+"name": "Myr Retriever",
+"oracleId": "d07d3be3-f69d-4484-8467-cffd43871788",
+"spoiler": false,
+"typeLine": "Artifact Creature — Myr"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2146,
+"name": "Cloud Key",
+"oracleId": "2a838818-d590-4374-9a63-d9e6381a0f0d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "with \"Artifact\" or \"Creature\" chosen",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 2408,
+"name": "Infinite artifact ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2409,
+"name": "Infinite artifact LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2419,
+"name": "Infinite artifact sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "C",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Myr Retriever, adding {C}{C}.\nWhen Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.\nCast Scrap Trawler by paying its mana cost, which is reduced by Cloud Key.\nActivate Ashnod's Altar by sacrificing Scrap Trawler, adding {C}{C}.\nWhen Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.\nCast Myr Retriever by paying its mana cost, which is reduced by Cloud Key.\nRepeat.",
+"notes": "",
+"popularity": 10395,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "243-628-2034",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 628,
+"name": "Mikaeus, the Unhallowed",
+"oracleId": "5d27c63e-d1ef-48af-b51d-01ebc6daeac9",
+"spoiler": false,
+"typeLine": "Legendary Creature — Zombie Cleric"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 243,
+"name": "Plague Belcher",
+"oracleId": "f086a82d-8dbe-4d02-a076-03789704e9d4",
+"spoiler": false,
+"typeLine": "Creature — Zombie Beast"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "without a +1/+1 counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "B",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Plague Belcher.\nWhen Plague Belcher dies, its undying ability triggers, returning it from your graveyard to the battlefield with a +1/+1 counter on it.\nWhen Plague Belcher enters the battlefield, it triggers, putting a -1/-1 counter on it.\nRepeat.",
+"notes": "",
+"popularity": 10154,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "240-643-2034",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 240,
+"name": "Atla Palani, Nest Tender",
+"oracleId": "b56cebe0-3752-4ce5-afbd-911543784015",
+"spoiler": false,
+"typeLine": "Legendary Creature — Human Shaman"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 643,
+"name": "Maskwood Nexus",
+"oracleId": "9b2cdbed-c733-409b-b0e4-2c8960c25111",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 60,
+"name": "Near-infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 79,
+"name": "Near-infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 138,
+"name": "Near-infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 134,
+"name": "Near-infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 136,
+"name": "Near-infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 1007,
+"name": "Put all creature cards in your library onto the battlefield, then into your graveyard",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "RGW",
+"manaNeeded": "",
+"easyPrerequisites": "You control another creature.",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing another creature.\nWhen the creature dies as an Egg due to Maskwood Nexus, Atla triggers, revealing a creature card from your library and putting it onto the battlefield.\nRepeat as desired / able.",
+"notes": "The combo can continue as long as there are creature cards in your library.",
+"popularity": 9097,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1263-2034-4871",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 4871,
+"name": "Pitiless Plunderer",
+"oracleId": "a784481f-eccb-4112-bb38-04a659319660",
+"spoiler": false,
+"typeLine": "Creature — Human Pirate"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1263,
+"name": "Bloodsoaked Champion",
+"oracleId": "cad09970-14c8-4d80-82fe-6c855efb0191",
+"spoiler": false,
+"typeLine": "Creature — Human Warrior"
+},
+"zoneLocations": [
+"G"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "B",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "You have attacked this turn.\n",
+"description": "Activate Ashnod's Altar by sacrificing Bloodsoaked Champion, adding {C}{C}.\nWhen Bloodsoaked Champion dies, Pitiless Plunderer triggers, creating a Treasure token.\nActivate the Treasure token by tapping and sacrificing it, adding {B}.\nActivate Bloodsoaked Champion by paying {1}{B}, returning it from your graveyard to the battlefield tapped.\nRepeat.",
+"notes": "",
+"popularity": 8725,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1020-2034-2866-4985",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2866,
+"name": "Scrap Trawler",
+"oracleId": "164f3f85-21fc-40b7-9871-4f303ba98428",
+"spoiler": false,
+"typeLine": "Artifact Creature — Construct"
+},
+"zoneLocations": [
+"G"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1020,
+"name": "Myr Retriever",
+"oracleId": "d07d3be3-f69d-4484-8467-cffd43871788",
+"spoiler": false,
+"typeLine": "Artifact Creature — Myr"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 4985,
+"name": "Jhoira's Familiar",
+"oracleId": "df4b5f7b-9d83-49b1-bd5e-77d0652eb34c",
+"spoiler": false,
+"typeLine": "Artifact Creature — Bird"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 2408,
+"name": "Infinite artifact ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2409,
+"name": "Infinite artifact LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2419,
+"name": "Infinite artifact sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "C",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Myr Retriever, adding {C}{C}.\nWhen Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.\nCast Scrap Trawler by paying its mana cost, which is reduced by Jhoira's Familiar.\nActivate Ashnod's Altar by sacrificing Scrap Trawler, adding {C}{C}.\nWhen Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.\nCast Myr Retriever by paying its mana cost, which is reduced by Jhoira's Familiar.\nRepeat.",
+"notes": "",
+"popularity": 8455,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "856-2034-4231-4871",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 4231,
+"name": "Academy Manufactor",
+"oracleId": "f36d1d8b-8303-44a9-ab56-531931641ea2",
+"spoiler": false,
+"typeLine": "Artifact Creature — Assembly-Worker"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 4871,
+"name": "Pitiless Plunderer",
+"oracleId": "a784481f-eccb-4112-bb38-04a659319660",
+"spoiler": false,
+"typeLine": "Creature — Human Pirate"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 856,
+"name": "Cauldron Familiar",
+"oracleId": "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+"spoiler": false,
+"typeLine": "Creature — Cat"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 2408,
+"name": "Infinite artifact ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2409,
+"name": "Infinite artifact LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2419,
+"name": "Infinite artifact sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 587,
+"name": "Infinite artifact tokens",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 5,
+"name": "Infinite colored mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 26,
+"name": "Infinite lifeloss",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 91,
+"name": "Infinite Treasure tokens",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "B",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Cauldron Familiar\nWhen Cauldron Familar dies, Pitiless Plunderer triggers, creating a Food, a Clue, and a Treasure token.\nActivate Cauldron Familiar by sacrificing a Food, returning Cauldron Familiar from your graveyard to the battlefield.\nWhen Cauldron Familiar enters the battlefield, it triggers, causing each opponent to lose 1 life and you to gain 1 life.\nRepeat.",
+"notes": "",
+"popularity": 8213,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-6431--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 6431,
+"name": "Celes, Rune Knight",
+"oracleId": "aea8345a-191d-4c62-8d15-a716a9934b66",
+"spoiler": false,
+"typeLine": "Legendary Creature — Human Wizard Knight"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "without a -1/-1 counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 115,
+"name": "Infinite +1/+1 counters on creatures you control",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "RWB",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist creature, adding {C}{C}.\nWhen the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.\nWhen the persist creature enters the battlefield, Celes's second ability triggers, putting a +1/+1 counter on each creature you control.\nRepeat.",
+"notes": "",
+"popularity": 8132,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "945-1303-2034",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 945,
+"name": "Relentless Dead",
+"oracleId": "7404c078-228b-4296-bf1f-62f57bf832d9",
+"spoiler": false,
+"typeLine": "Creature — Zombie"
+},
+"zoneLocations": [
+"H"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1303,
+"name": "Necroduality",
+"oracleId": "d36acdfe-2b1b-4c19-8b81-0b3127e480fe",
+"spoiler": false,
+"typeLine": "Enchantment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2421,
+"name": "Infinite recursion of Zombie cards in your graveyard",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+}
+],
+"identity": "UB",
+"manaNeeded": "{B}{B}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Cast Relentless Dead by paying {B}{B}.\nWhen Relentless Dead enters the battlefield, Necroduality triggers, creating a token copy of it.\nActivate Ashnod's Altar by sacrificing the nontoken Relentless Dead, adding {C}{C}.\nWhen Relentless Dead dies, its first and second abilities trigger. Choose not to pay for either.\nActivate Ashnod's Altar by sacrificing the token Relentless Dead, adding {C}{C}.\nWhen the token Relentless Dead dies, its first and second abilities trigger.\nResolve the first trigger, choosing not to pay.\nResolve the second trigger, causing you to pay {2} to return Relentless Dead from your graveyard to the battlefield.\nRepeat from step 2.",
+"notes": "",
+"popularity": 7844,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-5003-6199",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 5003,
+"name": "Nim Deathmantle",
+"oracleId": "66d41377-626d-4ae6-ba86-17bf0c8b3362",
+"spoiler": false,
+"typeLine": "Artifact — Equipment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 6199,
+"name": "Marionette Apprentice",
+"oracleId": "726d9d2c-736a-4852-9938-a0f50d8fd89f",
+"spoiler": false,
+"typeLine": "Creature — Human Artificer"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 26,
+"name": "Infinite lifeloss",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "B",
+"manaNeeded": "{2}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Marionette Apprentice, adding {C}{C}.\nWhen Marionette Apprentice dies, Nim Deathmantle triggers, causing you to pay {4} to return Marionette Apprentice from your graveyard to the battlefield and attach Nim Deathmantle to it.\nWhen Marionette Apprentice enters, it triggers, creating a creature token.\nActivate Ashnod's Altar by sacrificing a creature token, adding {C}{C}.\nWhen the creature token dies, Marionette Apprentice triggers, causing each opponent to lose 1 life.\nRepeat.",
+"notes": "",
+"popularity": 7644,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-4477-7182",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 7182,
+"name": "Ashling, the Limitless",
+"oracleId": "77a9e7cf-76e9-4323-8504-a5b831de00be",
+"spoiler": false,
+"typeLine": "Legendary Creature — Elemental Sorcerer"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 4477,
+"name": "Greenwarden of Murasa",
+"oracleId": "2facb1b3-4522-4610-a0ab-29ac53ca7fcd",
+"spoiler": false,
+"typeLine": "Creature — Elemental"
+},
+"zoneLocations": [
+"H"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 448,
+"name": "Return all cards from your graveyard to your hand",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "WUBRG",
+"manaNeeded": "{4}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Cast Greenwarden of Murasa for its evoke cost by paying {4}.\nWhen Greenwarden of Murasa enters, its first ability and evoke abilities trigger.\nResolve the first trigger, optionally returning a card from your graveyard to your hand.\nHolding priority, activate Ashnod's Altar by sacrificing Greenwarden of Murasa, adding {C}{C}.\nWhen Greenwarden of Murasa dies, Ashling triggers, creating a token copy of Greenwarden of Murasa with haste.\nWhen the Greenwarden of Murasa token enters, it triggers, returning Greenwarden of Murasa from your graveyard to your hand.\nResolve the remaining Greenwarden of Murasa ability from step 2, doing nothing.\nActivate Ashnod's Altar by sacrificing the Greenwarden of Murasa token, adding {C}{C}.\nRepeat.",
+"notes": "",
+"popularity": 7610,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "856-2034-4321-4871",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 4321,
+"name": "Peregrin Took",
+"oracleId": "188da0ad-8524-4fb2-915e-1876dc9df89f",
+"spoiler": false,
+"typeLine": "Legendary Creature — Halfling Citizen"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 856,
+"name": "Cauldron Familiar",
+"oracleId": "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+"spoiler": false,
+"typeLine": "Creature — Cat"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 4871,
+"name": "Pitiless Plunderer",
+"oracleId": "a784481f-eccb-4112-bb38-04a659319660",
+"spoiler": false,
+"typeLine": "Creature — Human Pirate"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 2408,
+"name": "Infinite artifact ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2409,
+"name": "Infinite artifact LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2419,
+"name": "Infinite artifact sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 587,
+"name": "Infinite artifact tokens",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 5,
+"name": "Infinite colored mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 26,
+"name": "Infinite lifeloss",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 91,
+"name": "Infinite Treasure tokens",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "BG",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Cauldron Familiar, adding {C}{C}.\nWhen Cauldron Familiar dies, Pitiless Plunderer triggers, creating a Treasure and a Food artifact token.\nActivate Cauldron Familiar by sacrificing the Food, returning Cauldron Familiar to the battlefield from your graveyard.\nWhen Cauldron Familiar enters the battlefield, it triggers, causing each opponent to lose 1 life and you to gain one life.\nRepeat.",
+"notes": "",
+"popularity": 7568,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1020-1976-2034-2866",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2866,
+"name": "Scrap Trawler",
+"oracleId": "164f3f85-21fc-40b7-9871-4f303ba98428",
+"spoiler": false,
+"typeLine": "Artifact Creature — Construct"
+},
+"zoneLocations": [
+"G"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1020,
+"name": "Myr Retriever",
+"oracleId": "d07d3be3-f69d-4484-8467-cffd43871788",
+"spoiler": false,
+"typeLine": "Artifact Creature — Myr"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1976,
+"name": "Etherium Sculptor",
+"oracleId": "96b87445-6362-4a17-91b2-cbf203fd03fd",
+"spoiler": false,
+"typeLine": "Artifact Creature — Vedalken Artificer"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 2408,
+"name": "Infinite artifact ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2409,
+"name": "Infinite artifact LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2419,
+"name": "Infinite artifact sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "U",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Myr Retriever, adding {C}{C}.\nWhen Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.\nCast Scrap Trawler by paying its mana cost, which is reduced by Etherium Sculptor.\nActivate Ashnod's Altar by sacrificing Scrap Trawler, adding {C}{C}.\nWhen Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.\nCast Myr Retriever by paying its mana cost, which is reduced by Etherium Sculptor.\nRepeat.",
+"notes": "",
+"popularity": 7448,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2775-4772",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2775,
+"name": "Slimefoot, the Stowaway",
+"oracleId": "fd541139-de13-4b32-93ba-070ecf711d33",
+"spoiler": false,
+"typeLine": "Legendary Creature — Fungus"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 4772,
+"name": "Doubling Season",
+"oracleId": "01546b7d-a233-4176-8843-d732074dc5b6",
+"spoiler": false,
+"typeLine": "Enchantment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 13,
+"name": "Infinite damage",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "BG",
+"manaNeeded": "{4}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Slimefoot by paying {4}, creating two 1/1 Saproling creature tokens.\nActivate Ashnod's Altar twice by sacrificing both Saproling tokens, adding {C}{C}{C}{C}.\nSlimefoot triggers twice, dealing 2 damage to each opponent and causing you to gain two life.\nRepeat.",
+"notes": "",
+"popularity": 7391,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2558-4139",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 4139,
+"name": "Thopter Foundry",
+"oracleId": "88bef744-550e-4f33-b1ff-a8ee990ec754",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2558,
+"name": "Sword of the Meek",
+"oracleId": "215c287d-56a5-46da-b49e-8524b6d320a4",
+"spoiler": false,
+"typeLine": "Artifact — Equipment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "WUB",
+"manaNeeded": "{1}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Thopter Foundry by paying {1} and sacrificing Sword of the Meek, creating a 1/1 Thopter artifact creature token and gaining 1 life.\nThe Thopter token enters the battlefield, triggering Sword of the Meek, returning Sword of the Meek to the battlefield equipped to the Thopter.\nActivate Ashnod's Altar by sacrificing the Thopter token, adding {C}{C}.\nRepeat.",
+"notes": "",
+"popularity": 7370,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": true,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-5961--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 5961,
+"name": "Uncivil Unrest",
+"oracleId": "bd655e8b-f192-4635-9e23-357b6f89ef8f",
+"spoiler": false,
+"typeLine": "Enchantment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "without a -1/-1 counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist creature.\nWhen the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield without a -1/-1 counter on it due to Uncivil Unrest.\nRepeat.",
+"notes": "",
+"popularity": 7341,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "659-2034-2178",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 659,
+"name": "Krenko, Mob Boss",
+"oracleId": "68418069-f615-40ef-ae0d-764192acae00",
+"spoiler": false,
+"typeLine": "Legendary Creature — Goblin Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2178,
+"name": "Thornbite Staff",
+"oracleId": "dae4815e-9025-4993-ab46-52a3f1a7219e",
+"spoiler": false,
+"typeLine": "Kindred Artifact — Shaman Equipment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 21,
+"name": "Infinite creature tokens",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "Thornbite Staff attached to Krenko.\nKrenko does not have summoning sickness.\nYou control at least one additional Goblin.",
+"description": "Activate Krenko by tapping it, creating at least two 1/1 Goblin creature tokens.\nActivate Ashnod's Altar by sacrificing a Goblin token, adding {C}{C}.\nThe Goblin dies, triggering Krenko, untapping Krenko.\nRepeat.",
+"notes": "",
+"popularity": 7184,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "245-1722-2034",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 245,
+"name": "Marneus Calgar",
+"oracleId": "f6479f7e-01f4-49f1-a444-04bf38934f6b",
+"spoiler": false,
+"typeLine": "Legendary Creature — Astartes Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1722,
+"name": "Nadir Kraken",
+"oracleId": "5a73d439-bd78-42e1-90ae-eedd30536881",
+"spoiler": false,
+"typeLine": "Creature — Kraken"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 24,
+"name": "Infinite card draw",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 61,
+"name": "Infinite draw triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2284,
+"name": "Near-infinite +1/+1 counters on a creature",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 138,
+"name": "Near-infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 207,
+"name": "Near-infinite creature tokens",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 134,
+"name": "Near-infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 60,
+"name": "Near-infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 79,
+"name": "Near-infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 136,
+"name": "Near-infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "WUB",
+"manaNeeded": "{1}",
+"easyPrerequisites": "",
+"notablePrerequisites": "You have a way to draw a card.",
+"description": "Draw a card.\nNadir Kraken triggers, causing you to pay {1} to put a +1/+1 counter on it and create a 1/1 Tentacle creature token.\nThe Tentacle enters the battlefield, triggering Marneus.\nHolding priority, activate Ashnod's Altar by sacrificing the Tentacle, adding {C}{C}.\nResolve the Marneus trigger, causing you to draw a card.\nRepeat from step 2.",
+"notes": "",
+"popularity": 7054,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "240-2034-2178",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 240,
+"name": "Atla Palani, Nest Tender",
+"oracleId": "b56cebe0-3752-4ce5-afbd-911543784015",
+"spoiler": false,
+"typeLine": "Legendary Creature — Human Shaman"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2178,
+"name": "Thornbite Staff",
+"oracleId": "dae4815e-9025-4993-ab46-52a3f1a7219e",
+"spoiler": false,
+"typeLine": "Kindred Artifact — Shaman Equipment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 51,
+"name": "Put all creature cards from your library onto the battlefield",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "RGW",
+"manaNeeded": "{2}",
+"easyPrerequisites": "",
+"notablePrerequisites": "Thornbite Staff attached to Atla.\nAtla does not have summoning sickness.",
+"description": "Activate Atla by paying {2} and tapping it, creating a 0/1 Egg creature token.\nActivate Ashnod's Altar by sacrificing the Egg, adding {C}{C}.\nThe Egg dies, triggering Atla twice.\nResolve the first Atla trigger, untapping it.\nResolve the second Atla trigger, revealing cards from the top of your library until you reveal a creature card, then putting the creature card onto the battlefield and all other revealed cards on the bottom of your library.\nRepeat.",
+"notes": "",
+"popularity": 6773,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-2557-2775",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2775,
+"name": "Slimefoot, the Stowaway",
+"oracleId": "fd541139-de13-4b32-93ba-070ecf711d33",
+"spoiler": false,
+"typeLine": "Legendary Creature — Fungus"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2557,
+"name": "Parallel Lives",
+"oracleId": "84dc94b2-95fb-4d53-aaa2-191cb645639f",
+"spoiler": false,
+"typeLine": "Enchantment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 13,
+"name": "Infinite damage",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "BG",
+"manaNeeded": "{4}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Slimefoot by paying {4}, creating two 1/1 Saproling creature tokens.\nActivate Ashnod's Altar twice by sacrificing both Saproling tokens, adding {C}{C}{C}{C}.\nSlimefoot triggers twice, dealing 2 damage to each opponent and causing you to gain two life.\nRepeat.",
+"notes": "",
+"popularity": 6656,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-3910-5003",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 5003,
+"name": "Nim Deathmantle",
+"oracleId": "66d41377-626d-4ae6-ba86-17bf0c8b3362",
+"spoiler": false,
+"typeLine": "Artifact — Equipment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 3910,
+"name": "Breya, Etherium Shaper",
+"oracleId": "d460a9e2-5a7d-4562-880e-45174be19a9d",
+"spoiler": false,
+"typeLine": "Legendary Artifact Creature — Human"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 2408,
+"name": "Infinite artifact ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 587,
+"name": "Infinite artifact tokens",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 21,
+"name": "Infinite creature tokens",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "WUBR",
+"manaNeeded": "{2}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Breya, adding {C}{C}.\nWhen Breya dies, Nim Deathmantle triggers, causing you to pay {4} to return Breya from your graveyard to the battlefield and attach Nim Deathmantle to it.\nWhen Breya enters, it triggers, creating two creature tokens.\nActivate Ashnod's Altar by sacrificing a creature token, adding {C}{C}.\nRepeat.",
+"notes": "",
+"popularity": 6598,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "659-2034-2645",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 659,
+"name": "Krenko, Mob Boss",
+"oracleId": "68418069-f615-40ef-ae0d-764192acae00",
+"spoiler": false,
+"typeLine": "Legendary Creature — Goblin Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2645,
+"name": "Staff of Domination",
+"oracleId": "d7888719-647d-4022-a211-822fa09f0791",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 24,
+"name": "Infinite card draw",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 21,
+"name": "Infinite creature tokens",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 61,
+"name": "Infinite draw triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 65,
+"name": "Infinite mana creatures you control can produce",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 57,
+"name": "Infinite untap of creatures you control",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 1557,
+"name": "Tap all creatures opponents control",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "",
+"easyPrerequisites": "Krenko, Mob Boss does not have summoning sickness.",
+"notablePrerequisites": "You control at least two Goblins.",
+"description": "Activate Krenko by tapping it, creating at least two 1/1 Goblin creature tokens.\nActivate Ashnod's Altar twice by sacrificing two Goblin tokens, adding {C}{C}{C}{C}.\nActivate Staff of Domination's third ability by paying {3}, untapping Krenko.\nActivate Staff of Domination's first ability by paying {1}, untapping it.\nRepeat.",
+"notes": "",
+"popularity": 6587,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1020-2034-2866-4947",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 4947,
+"name": "Sai, Master Thopterist",
+"oracleId": "52241b9c-7a69-4176-9234-8bdab09d8e64",
+"spoiler": false,
+"typeLine": "Legendary Creature — Human Artificer"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1020,
+"name": "Myr Retriever",
+"oracleId": "d07d3be3-f69d-4484-8467-cffd43871788",
+"spoiler": false,
+"typeLine": "Artifact Creature — Myr"
+},
+"zoneLocations": [
+"G"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2866,
+"name": "Scrap Trawler",
+"oracleId": "164f3f85-21fc-40b7-9871-4f303ba98428",
+"spoiler": false,
+"typeLine": "Artifact Creature — Construct"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 2408,
+"name": "Infinite artifact ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 21,
+"name": "Infinite creature tokens",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "U",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Scrap Trawler, adding {C}{C}.\nWhen Scrap Trawler dies, it triggers, returning Myr Retriever from your graveyard to your hand.\nCast Myr Retriever by paying {2}.\nSai triggers, creating a 1/1 Thopter artifact creature token.\nActivate Ashnod's Altar twice by sacrificing the Thopter and Myr Retriever, adding {C}{C}{C}{C}.\nWhen Myr Retriever dies, it triggers, returning Scrap Trawler from your graveyard to your hand.\nCast Scrap Trawler by paying {3}.\nSai triggers, creating a 1/1 Thopter artifact creature token.\nRepeat.",
+"notes": "",
+"popularity": 6491,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "245-2034-4871",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 245,
+"name": "Marneus Calgar",
+"oracleId": "f6479f7e-01f4-49f1-a444-04bf38934f6b",
+"spoiler": false,
+"typeLine": "Legendary Creature — Astartes Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 4871,
+"name": "Pitiless Plunderer",
+"oracleId": "a784481f-eccb-4112-bb38-04a659319660",
+"spoiler": false,
+"typeLine": "Creature — Human Pirate"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 24,
+"name": "Infinite card draw",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 61,
+"name": "Infinite draw triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 134,
+"name": "Near-infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 60,
+"name": "Near-infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 79,
+"name": "Near-infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 136,
+"name": "Near-infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "WUB",
+"manaNeeded": "{6}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Marneus by paying {6}, creating two 2/2 Astartes Warrior creature tokens.\nThe tokens enter the battlefield, triggering Marneus, causing you to draw a card.\nActivate Ashnod's Altar two times by sacrificing the Astartes Warriors, adding {C}{C}{C}{C}.\nThe Astartes Warriors die, triggering Pitiless Plunderer twice, creating two Treasure tokens.\nThe Treasures enter the battlefield, triggering Marneus, causing you to draw a card.\nActivate the two Treasure tokens by tapping and sacrificing them, adding {2}.\nRepeat.",
+"notes": "",
+"popularity": 6333,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1020-1913-2034-2866",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 1913,
+"name": "Imotekh the Stormlord",
+"oracleId": "425fea06-76ec-4cd9-bd3b-750504fd7fd2",
+"spoiler": false,
+"typeLine": "Legendary Artifact Creature — Necron"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2866,
+"name": "Scrap Trawler",
+"oracleId": "164f3f85-21fc-40b7-9871-4f303ba98428",
+"spoiler": false,
+"typeLine": "Artifact Creature — Construct"
+},
+"zoneLocations": [
+"G"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1020,
+"name": "Myr Retriever",
+"oracleId": "d07d3be3-f69d-4484-8467-cffd43871788",
+"spoiler": false,
+"typeLine": "Artifact Creature — Myr"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 21,
+"name": "Infinite creature tokens",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "B",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing Myr Retriever, adding {C}{C}.\nWhen Myr Retriever dies, it triggers, returning Scrap Trawler to your hand from your graveyard.\nImotekh the Stormlord's first ability triggers, creating two 2/2 Necron Warrior artifact creature tokens.\nActivate Ashnod's Altar by sacrificing a Necron Warrior, adding {C}{C}.\nCast Scrap Trawler by paying {3}.\nActivate Ashnod's Altar by sacrificing Scrap Trawler, adding {C}{C}.\nWhen Scrap Trawler dies, it triggers, returning Myr Retriever to your hand from your graveyard.\nImotekh the Stormlord's first ability triggers, creating two 2/2 Necron Warrior artifact creature tokens.\nCast Myr Retriever by paying {2}.\nRepeat.",
+"notes": "",
+"popularity": 6280,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "618-2034-2178",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 618,
+"name": "Kiki-Jiki, Mirror Breaker",
+"oracleId": "a34b7416-cfe3-4a1e-a8c1-a3056b747519",
+"spoiler": false,
+"typeLine": "Legendary Creature — Goblin Shaman"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2178,
+"name": "Thornbite Staff",
+"oracleId": "dae4815e-9025-4993-ab46-52a3f1a7219e",
+"spoiler": false,
+"typeLine": "Kindred Artifact — Shaman Equipment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "Thornbite Staff attached to Kiki-Jiki.\nYou control at least one nonlegendary creature.",
+"description": "Activate Kiki-Jiki by tapping it, creating a token copy of any nonlegendary creature you control with haste.\nActivate Ashnod's Altar by sacrificing the creature token, adding {C}{C}.\nThe token dies, triggering Kiki-Jiki, untapping Kiki-Jiki.\nRepeat.",
+"notes": "",
+"popularity": 6197,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": true,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "796-1762-2034",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 1762,
+"name": "Wilhelt, the Rotcleaver",
+"oracleId": "eada96a1-4964-4ad0-b0e3-2df08d6ae188",
+"spoiler": false,
+"typeLine": "Legendary Creature — Zombie Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 796,
+"name": "Poppet Stitcher // Poppet Factory",
+"oracleId": "bc2d0702-b140-4b78-8a8f-3a6d19073b59",
+"spoiler": false,
+"typeLine": "Creature — Human Wizard // Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": 2
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "UB",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "You control an additional Zombie creature.",
+"description": "Activate Ashnod's Altar by  sacrificing a Zombie creature, adding {C}{C}.\nWilhelt triggers, creating a 3/3 Zombie token with no abilities due to Poppet Factory.\nRepeat.",
+"notes": "",
+"popularity": 6145,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-6461--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 6461,
+"name": "Warden of the Grove",
+"oracleId": "13bf8103-3db3-4ee6-a6bb-441aabfd9e41",
+"spoiler": false,
+"typeLine": "Creature — Hydra"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "with a counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "without a -1/-1 counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "G",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist creature.\nWhen the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.\nWhen the persist creature enters, Warden of the Grove triggers, putting a +1/+1 counter on the persist creature.\nRepeat",
+"notes": "",
+"popularity": 6060,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-3249--45",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 3249,
+"name": "Havengul Lich",
+"oracleId": "1fb02bad-0d1f-437f-a269-f51cc19b280f",
+"spoiler": false,
+"typeLine": "Creature — Zombie Wizard"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 45,
+"name": "Creature Castable for {C}",
+"scryfallQuery": "t:creature mv<=1 (mana={0} or mana={C} or mana={1} or mana={X})",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28t%3Acreature+mv%3C%3D1+%28mana%3D%7B0%7D+or+mana%3D%7BC%7D+or+mana%3D%7B1%7D+or+mana%3D%7BX%7D%29%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 17,
+"name": "Infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "UB",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the creature that can be cast using {C}, adding {C}{C}.\nActivate Havengul Lich by paying {1}, allowing you to cast the sacrificed creature from your graveyard this turn.\nCast the creature by paying its mana cost.\nRepeat.",
+"notes": "",
+"popularity": 5935,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-4535--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 4535,
+"name": "Good-Fortune Unicorn",
+"oracleId": "1e0cdff3-3ec5-41fc-8053-f072bae156b3",
+"spoiler": false,
+"typeLine": "Creature — Unicorn"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "without a -1/-1 counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "GW",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist creature.\nWhen the persist creature dies, its persist ability triggers, returning it from your graveyard to the battlefield with a -1/-1 counter on it.\nWhen the persist creature enters, Good-Fortune Unicorn triggers, putting a +1/+1 counter on the persist creature.\nRepeat",
+"notes": "",
+"popularity": 5759,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": true,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2034-7430--5",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2034,
+"name": "Ashnod's Altar",
+"oracleId": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 7430,
+"name": "Gorma, the Gullet",
+"oracleId": "ae5f30cc-a22e-4fbb-9510-e9429de3623c",
+"spoiler": false,
+"typeLine": "Legendary Creature — Pest Frog"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 5,
+"name": "Persist Creature",
+"scryfallQuery": "keyword:persist t:creature",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28keyword%3Apersist+t%3Acreature%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "without a -1/-1 counter on it",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 2244,
+"name": "Infinite +1/+1 counters on a creature",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "BG",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Ashnod's Altar by sacrificing the persist creature.\nWhen the persist creature dies, its persist ability and Gorma trigger.\nResolve the Gorma trigger, putting a +1/+1 counter on it.\nResolve the persist trigger, returning it from your graveyard to the battlefield with at least one +1/+1 counter on it due to Gorma.\nRemove a +1/+1 and a -1/-1 counter from that creature as a state-based action.\nRepeat.",
+"notes": "Each loop, Gorma will place an additional +1/+1 counter on the persist creature compared to the previous loop. This'll eventually result in both the persist creature and Gorma having infinite +1/+1 counters on them.",
+"popularity": 5583,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "618-1537",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 618,
+"name": "Kiki-Jiki, Mirror Breaker",
+"oracleId": "a34b7416-cfe3-4a1e-a8c1-a3056b747519",
+"spoiler": false,
+"typeLine": "Legendary Creature — Goblin Shaman"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1537,
+"name": "Zealous Conscripts",
+"oracleId": "1dae6f39-2cbd-485c-b190-017a26401fd4",
+"spoiler": false,
+"typeLine": "Creature — Human Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 39,
+"name": "Infinite creature tokens with haste",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Kiki-Jiki by tapping it, creating a token copy of Zealous Conscripts with haste.\nWhen the Zealous Conscripts token enters, it triggers, untapping Kiki-Jiki\nRepeat.",
+"notes": "",
+"popularity": 29157,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "618-2240-2943",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2240,
+"name": "Conspicuous Snoop",
+"oracleId": "f5d1bd3c-0e65-4999-a810-881b2389b40e",
+"spoiler": false,
+"typeLine": "Creature — Goblin Rogue"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 618,
+"name": "Kiki-Jiki, Mirror Breaker",
+"oracleId": "a34b7416-cfe3-4a1e-a8c1-a3056b747519",
+"spoiler": false,
+"typeLine": "Legendary Creature — Goblin Shaman"
+},
+"zoneLocations": [
+"L"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2943,
+"name": "Goblin Recruiter",
+"oracleId": "792e1072-00bf-4f63-b956-5f20cdf09f11",
+"spoiler": false,
+"typeLine": "Creature — Goblin"
+},
+"zoneLocations": [
+"H"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 39,
+"name": "Infinite creature tokens with haste",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "{1}{R}",
+"easyPrerequisites": "Conspicuous Snoop does not have summoning sickness.",
+"notablePrerequisites": "",
+"description": "Cast Goblin Recruiter by paying {1}{R}. When it enters, it triggers, searching your library for Kiki-Jiki and putting it on top of your library.\nActivate Conspicuous Snoop using Kiki-Jiki's ability by tapping it, creating a token copy of Conspicuous Snoop with haste.\nRepeat step 2 using the Conspicuous Snoop token.",
+"notes": "",
+"popularity": 21937,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": false,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "618-2105",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2105,
+"name": "Combat Celebrant",
+"oracleId": "5e15ff93-99a0-4000-918e-4bd2c257188d",
+"spoiler": false,
+"typeLine": "Creature — Human Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 618,
+"name": "Kiki-Jiki, Mirror Breaker",
+"oracleId": "a34b7416-cfe3-4a1e-a8c1-a3056b747519",
+"spoiler": false,
+"typeLine": "Legendary Creature — Goblin Shaman"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 19,
+"name": "Infinite combat phases",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 39,
+"name": "Infinite creature tokens with haste",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Kiki-Jiki by tapping it, creating a token copy of Combat Celebrant with haste.\nProceed to your combat step.\nDeclare the Combat Celebrant copy as an attacker, choosing to exert it as it attacks.\nThe Combat Celebrant copy triggers, untapping all other creatures you control and causing you to get an additional combat phase after this one.\nRepeat.",
+"notes": "",
+"popularity": 19501,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "618-1692",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 618,
+"name": "Kiki-Jiki, Mirror Breaker",
+"oracleId": "a34b7416-cfe3-4a1e-a8c1-a3056b747519",
+"spoiler": false,
+"typeLine": "Legendary Creature — Goblin Shaman"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1692,
+"name": "Helm of the Host",
+"oracleId": "83b43aba-bf9c-4da2-967d-9daa632e97d2",
+"spoiler": false,
+"typeLine": "Legendary Artifact — Equipment"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 80,
+"name": "Infinite tapped creature tokens",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 423,
+"name": "Infinite tapped creature tokens until end of turn",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "Helm of the Host attached to Kiki-Jiki.",
+"description": "At the beginning of your combat phase, Helm of the Host triggers, creating a non-legendary copy of Kiki-Jiki.\nActivate the untapped non-legendary Kiki-Jiki by tapping it, creating a token copy of itself.\nRepeat step 2.",
+"notes": "",
+"popularity": 16152,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1274-3693",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 1274,
+"name": "Heliod, Sun-Crowned",
+"oracleId": "63e596a2-9126-4af6-8782-c38687d664ad",
+"spoiler": false,
+"typeLine": "Legendary Enchantment Creature — God"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 3693,
+"name": "Walking Ballista",
+"oracleId": "4b515bb0-f275-4400-8032-3173b799ab40",
+"spoiler": false,
+"typeLine": "Artifact Creature — Construct"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 13,
+"name": "Infinite damage",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+}
+],
+"identity": "W",
+"manaNeeded": "{1}{W}",
+"easyPrerequisites": "",
+"notablePrerequisites": "Walking Ballista has at least two +1/+1 counters on it.",
+"description": "Activate Heliod by paying {1}{W}, giving Walking Ballista lifelink until end of turn.\nActivate Walking Ballista's second ability by removing a +1/+1 counter, dealing 1 damage to any target.\nWalking Ballista's lifelink triggers, causing you to gain 1 life.\nHeliod triggers, putting a +1/+1 counter on Walking Ballista.\nRepeat from step 2.",
+"notes": "",
+"popularity": 56168,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1274-1495",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 1274,
+"name": "Heliod, Sun-Crowned",
+"oracleId": "63e596a2-9126-4af6-8782-c38687d664ad",
+"spoiler": false,
+"typeLine": "Legendary Enchantment Creature — God"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1495,
+"name": "Triskelion",
+"oracleId": "74f67dcf-5afb-45aa-8d4b-3cdb23f6f2a1",
+"spoiler": false,
+"typeLine": "Artifact Creature — Construct"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 13,
+"name": "Infinite damage",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+}
+],
+"identity": "W",
+"manaNeeded": "{1}{W}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Heliod targeting Triskelion, giving it lifelink until end of turn.\nActivate Triskelion by removing a +1/+1 counter from it to deal 1 damage to any target, gaining you 1 life.\nHeliod triggers, putting a +1/+1 counter on Triskelion.\nRepeat from step 2 for infinite damage and lifegain.",
+"notes": "",
+"popularity": 6488,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1274-2290",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2290,
+"name": "Spike Feeder",
+"oracleId": "5b147eab-39dd-4c2a-8f59-d778037788aa",
+"spoiler": false,
+"typeLine": "Creature — Spike"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1274,
+"name": "Heliod, Sun-Crowned",
+"oracleId": "63e596a2-9126-4af6-8782-c38687d664ad",
+"spoiler": false,
+"typeLine": "Legendary Enchantment Creature — God"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+}
+],
+"identity": "GW",
+"manaNeeded": "",
+"easyPrerequisites": "Spike feeder has at least two +1/+1 counters on it.",
+"notablePrerequisites": "",
+"description": "Activate Spike Feeder's second ability, removing a +1/+1 counter from Spike Feeder and gaining 2 life.\nTarget Spike Feeder with Heliod, Sun-Crown's ability, putting a +1/+1 counter on it.\nRepeat for infinite lifegain.",
+"notes": "",
+"popularity": 6148,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2105-3337--140",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 3337,
+"name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+"oracleId": "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+"spoiler": false,
+"typeLine": "Enchantment — Saga // Enchantment Creature — Goblin Shaman"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": 2
+},
+{
+"card": {
+"id": 2105,
+"name": "Combat Celebrant",
+"oracleId": "5e15ff93-99a0-4000-918e-4bd2c257188d",
+"spoiler": false,
+"typeLine": "Creature — Human Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 140,
+"name": "Mana Dork or Mana Dork Creator",
+"scryfallQuery": "otag:mana-dork (o:{T} or otag:animate-land or otag:copy-land)",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28otag%3Amana-dork+%28o%3A%7BT%7D+or+otag%3Aanimate-land+or+otag%3Acopy-land%29%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1
+}
+],
+"produces": [
+{
+"feature": {
+"id": 19,
+"name": "Infinite combat phases",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 39,
+"name": "Infinite creature tokens with haste",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "",
+"easyPrerequisites": "Reflection of Kiki-Jiki does not have summoning sickness.",
+"notablePrerequisites": "",
+"description": "Activate the mana dork by tapping it, adding one mana.\nActivate Reflection of Kiki-Jiki by paying {1} and tapping it, creating a token copy of Combat Celebrant with haste.\nDeclare the token Combat Celebrant as an attacker and exert it, untapping all creatures you control and gaining an extra combat.\nRepeat.",
+"notes": "",
+"popularity": 7171,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": true,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2105-2815-3337",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 3337,
+"name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+"oracleId": "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+"spoiler": false,
+"typeLine": "Enchantment — Saga // Enchantment Creature — Goblin Shaman"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2105,
+"name": "Combat Celebrant",
+"oracleId": "5e15ff93-99a0-4000-918e-4bd2c257188d",
+"spoiler": false,
+"typeLine": "Creature — Human Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2815,
+"name": "Professional Face-Breaker",
+"oracleId": "04152e7a-969c-4858-841b-0a569a9fc1bf",
+"spoiler": false,
+"typeLine": "Creature — Human Warrior"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 19,
+"name": "Infinite combat phases",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 39,
+"name": "Infinite creature tokens with haste",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "R",
+"manaNeeded": "{1}",
+"easyPrerequisites": "Reflection of Kiki-Jiki does not have summoning sickness.",
+"notablePrerequisites": "An opponent cannot block at least one creature you control.",
+"description": "Activate Reflection of KIki-Jiki by paying {1} and tapping it, creating a token copy of Combat Celebrant with haste.\nDeclare Combat Celebrant token and, if needed, an additional creature an opponent cannot block as attackers, choosing to exert Combat Celebrant as it attacks.\nWhen you attack, the token Combat Celebrant triggers, untapping all other creatures you control and causing you to get an additional combat phase after this one.\nWhen you deal combat damage, Professional Face-Breaker triggers, creating at least one Treasure token.\nActivate a Treasure by tapping and sacrificing it, adding one mana.\nRepeat.",
+"notes": "",
+"popularity": 3768,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": true,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1054-1538-1735",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 1735,
+"name": "Spellweaver Helix",
+"oracleId": "9aa8eef1-fc67-4d54-9783-4d0175a76741",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1054,
+"name": "Dragon's Approach",
+"oracleId": "47e191f7-6314-4875-b5ee-57e5daf089c4",
+"spoiler": false,
+"typeLine": "Sorcery"
+},
+"zoneLocations": [
+"H",
+"E"
+],
+"battlefieldCardState": "",
+"exileCardState": "(one of them) exiled by Spellweaver Helix",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 2,
+"usedFace": null
+},
+{
+"card": {
+"id": 1538,
+"name": "Coveted Prize",
+"oracleId": "56204530-7ab5-4610-9570-fba2673725ad",
+"spoiler": false,
+"typeLine": "Sorcery"
+},
+"zoneLocations": [
+"E"
+],
+"battlefieldCardState": "",
+"exileCardState": "exiled by Spellweaver Helix",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 1,
+"name": "Near-infinite damage",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 110,
+"name": "Near-infinite magecraft triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 68,
+"name": "Near-infinite storm count",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2820,
+"name": "Put a subset of creature cards from your library onto the battlefield",
+"uncountable": false,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "BR",
+"manaNeeded": "{2}{R}",
+"easyPrerequisites": "You have at least one additional copy of Dragon's Approach in your library.",
+"notablePrerequisites": "You have a full party.",
+"description": "Cast Dragon's Approach by paying {2}{R}.\nSpellweaver Helix triggers, causing you to cast a copy of Coveted Prize without paying its mana cost.\nResolve the copy of Coveted Prize, causing you to search your library for a Dragon's Approach and cast it without paying its mana cost.\nRepeat from step 2 until you have cast every Dragon's Approach in your library.\nResolve a Dragon's Approach, dealing 3 damage to each opponent, and allowing you to exile it and four other cards named Dragon's Approach from your graveyard to search your library for a Dragon creature card and put it onto the battlefield.\nRepeat step 5 for each remaining Dragon's Approach.",
+"notes": "",
+"popularity": 4,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2732-8531--248",
+"status": "E",
+"uses": [
+{
+"card": {
+"id": 2732,
+"name": "Prowling Geistcatcher",
+"oracleId": "175db9f1-0188-4640-9b54-6b461c5440aa",
+"spoiler": false,
+"typeLine": "Creature — Human Rogue"
+},
+"zoneLocations": [
+"B",
+"E"
+],
+"battlefieldCardState": null,
+"exileCardState": null,
+"libraryCardState": null,
+"graveyardCardState": null,
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 8531,
+"name": "Bogardan Dragonheart",
+"oracleId": "3f0dc347-adac-428b-8f04-858799e91243",
+"spoiler": false,
+"typeLine": "Creature — Human Shaman"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": null,
+"exileCardState": null,
+"libraryCardState": null,
+"graveyardCardState": null,
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [
+{
+"template": {
+"id": 248,
+"name": "Clone Effect",
+"scryfallQuery": "otag:clone",
+"scryfallApi": "https://api.scryfall.com/cards/search?q=%28otag%3Aclone%29+legal%3Acommander"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": null,
+"exileCardState": null,
+"libraryCardState": null,
+"graveyardCardState": null,
+"mustBeCommander": false,
+"quantity": 2
+}
+],
+"produces": [
+{
+"feature": {
+"id": 4,
+"name": "Infinite creature ETB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 3,
+"name": "Infinite creature LTB",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 6,
+"name": "Infinite creature sacrifice triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 7,
+"name": "Infinite death triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "BR",
+"manaNeeded": null,
+"easyPrerequisites": null,
+"notablePrerequisites": null,
+"description": null,
+"notes": null,
+"popularity": null,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": false,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "2645-8398",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 8398,
+"name": "Ring of Unity",
+"oracleId": "27833a39-7a80-4cb4-9c57-88c4b323709a",
+"spoiler": true,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 2645,
+"name": "Staff of Domination",
+"oracleId": "d7888719-647d-4022-a211-822fa09f0791",
+"spoiler": false,
+"typeLine": "Artifact"
+},
+"zoneLocations": [
+"B"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 24,
+"name": "Infinite card draw",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 11,
+"name": "Infinite colorless mana",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 61,
+"name": "Infinite draw triggers",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 15,
+"name": "Infinite lifegain",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 14,
+"name": "Infinite lifegain triggers",
+"uncountable": true,
+"status": "C"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 65,
+"name": "Infinite mana creatures you control can produce",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 57,
+"name": "Infinite untap of creatures you control",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 1557,
+"name": "Tap all creatures opponents control",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+}
+],
+"identity": "C",
+"manaNeeded": "",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Activate Staff of Domination by tapping it through the ability granted by Ring of Unity, adding {C}{C}.\nActivate Staff of Domination's first ability by paying {1}, untapping it.\nRepeat. Once you have infinite colorless mana, you may spend it to activate Staff of Domination's other abilities.",
+"notes": "",
+"popularity": 394,
+"spoiler": true,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": true,
+"competitiveBrawl": true,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+},
+{
+"id": "1295-2177-8469",
+"status": "OK",
+"uses": [
+{
+"card": {
+"id": 2177,
+"name": "Selective Memory",
+"oracleId": "3cfb4977-5b6d-4220-9c54-70920b3087ed",
+"spoiler": false,
+"typeLine": "Sorcery"
+},
+"zoneLocations": [
+"H"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 8469,
+"name": "Q, Stacking the Deck",
+"oracleId": "6866f0a4-5fe6-40d9-bbfc-6f116f4e415d",
+"spoiler": false,
+"typeLine": "Legendary Creature — Q"
+},
+"zoneLocations": [
+"H"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+},
+{
+"card": {
+"id": 1295,
+"name": "Thassa's Oracle",
+"oracleId": "1de1b591-a73f-4974-b507-8c63e07a0868",
+"spoiler": false,
+"typeLine": "Creature — Merfolk Wizard"
+},
+"zoneLocations": [
+"H"
+],
+"battlefieldCardState": "",
+"exileCardState": "",
+"libraryCardState": "",
+"graveyardCardState": "",
+"mustBeCommander": false,
+"quantity": 1,
+"usedFace": null
+}
+],
+"requires": [],
+"produces": [
+{
+"feature": {
+"id": 88,
+"name": "Exile your library",
+"uncountable": true,
+"status": "H"
+},
+"quantity": 1
+},
+{
+"feature": {
+"id": 2,
+"name": "Win the game",
+"uncountable": true,
+"status": "S"
+},
+"quantity": 1
+}
+],
+"identity": "UR",
+"manaNeeded": "{5}{U}{U}{U}{R}{R}",
+"easyPrerequisites": "",
+"notablePrerequisites": "",
+"description": "Cast Selective Memory by paying {3}{U}, exiling all nonland cards in your library.\nCast Q by paying {2}{R}{R}. When it enters, it triggers, exiling your library as there's no nonland cards in it.\nCast Thassa's Oracle by paying {U}{U}. When it enters, it triggers, causing you to win the game",
+"notes": "",
+"popularity": 0,
+"spoiler": false,
+"legalities": {
+"commander": true,
+"pauperCommanderMain": false,
+"pauperCommander": false,
+"oathbreaker": true,
+"predh": false,
+"standardBrawl": false,
+"brawl": false,
+"competitiveBrawl": false,
+"alchemy": false,
+"vintage": true,
+"legacy": true,
+"premodern": false,
+"modern": true,
+"pioneer": false,
+"standard": false,
+"pauper": false
+}
+}
+],
+"aliases": [
+{
+"id": "x"
+}
+]
+}

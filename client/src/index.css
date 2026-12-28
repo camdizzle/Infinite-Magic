@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-paper font-body text-ink antialiased; }
+  h1, h2, h3 { @apply font-display; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-plum; }
+  .on-mat :focus-visible { @apply outline-white; }
+}
+
+@layer components {
+  .link { @apply text-plum underline decoration-1 underline-offset-2 hover:text-plum-deep hover:decoration-2; }
+  .button { @apply rounded bg-plum px-4 py-2 font-bold text-white hover:bg-plum-deep disabled:opacity-60; }
+  .button-quiet { @apply rounded border border-ink/40 bg-white px-4 py-2 hover:border-ink disabled:opacity-60; }
+  /* Magic cards are 63 x 88 mm with a rounded corner about 1/20 of the width. */
+  .card-shape { @apply aspect-[63/88]; border-radius: 4.8% / 3.4%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
