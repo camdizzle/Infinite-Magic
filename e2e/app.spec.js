@@ -33,6 +33,38 @@ test('search says when nothing matches', async ({ page }) => {
   await expect(page.getByText('No cards found')).toBeVisible();
 });
 
+test('Enter waits for the results of what was typed', async ({ page }) => {
+  await page.goto('/');
+  const search = page.getByRole('combobox', { name: 'Search for a card' });
+  await search.fill('he');
+  await expect(page.getByRole('option').first()).toBeVisible();
+  await search.fill('ashnod');
+  await search.press('Enter');
+  await expect(page.getByRole('heading', { level: 1, name: "Ashnod's Altar" })).toBeVisible();
+});
+
+test('see all starts at the top of the group', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 600 });
+  await page.goto(ALTAR);
+  const link = page.getByRole('link', { name: /^See all .*Creatures/ });
+  const total = Number((await link.textContent()).match(/\d+/)[0]);
+  await link.click();
+  await expect(combos(page)).toHaveCount(Math.min(20, total));
+  await expect(page.getByRole('heading', { level: 2, name: 'Creatures' })).toBeInViewport();
+});
+
+test('an unknown price is never shown as a number', async ({ page }) => {
+  await page.route('**/combos', async (route) => {
+    const response = await route.fetch();
+    const json = await response.json();
+    for (const c of json.groups.flatMap((g) => g.combos)) { c.price = null; c.cards[0].price = null; }
+    await route.fulfill({ response, json });
+  });
+  await page.goto(HELIOD);
+  await expect(combos(page).first()).toContainText('Price incomplete');
+  await expect(page.getByText('$0.00')).toHaveCount(0);
+});
+
 test('filters survive a reload', async ({ page }) => {
   await page.goto(ALTAR);
   await page.getByRole('radio', { name: '2', exact: true }).click();
@@ -166,6 +198,19 @@ test.describe('my cards', () => {
     await expect(combos(page).first()).toBeVisible();
     await expect(page.getByText(/You own/)).toHaveCount(0);
     await expect(page.getByRole('option', { name: 'Cheapest to finish' })).toHaveCount(0);
+  });
+
+  test('the list cannot be cleared while a save is running', async ({ page }) => {
+    await save(page, "Ashnod's Altar");
+    const clear = page.getByRole('button', { name: 'Clear list' });
+    await expect(clear).toBeEnabled();
+    let release;
+    const held = new Promise((resolve) => { release = resolve; });
+    await page.route('**/match', async (route) => { await held; await route.continue(); });
+    await page.getByRole('button', { name: 'Save my cards' }).click();
+    await expect(clear).toBeDisabled();
+    release();
+    await expect(clear).toBeEnabled();
   });
 
   test('a list with no known names keeps the saved one', async ({ page }) => {

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { getCard, getCombos } from '../api.js';
 import CardImage from '../components/CardImage.jsx';
@@ -7,6 +7,7 @@ import Problem from '../components/Problem.jsx';
 import Results from '../components/Results.jsx';
 import { count, money } from '../format.js';
 import { joinPages, useCombos } from '../useCombos.js';
+import { useReveal } from '../useReveal.js';
 import { readView, writeView } from '../viewState.js';
 
 export default function Card({ owned }) {
@@ -18,6 +19,8 @@ export default function Card({ owned }) {
   const load = useCallback((v, signal) => getCombos(oracleId, v, signal), [oracleId]);
   const { pages, error, busy, more, retry } = useCombos(load, view);
   const result = joinPages(pages);
+  const results = useRef(null);
+  useReveal(results, view.group);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -58,7 +61,7 @@ export default function Card({ owned }) {
         )}
         {result?.unfilteredTotal > 0 && <Filters view={view} onChange={change} canFinish={owned.length > 0} />}
       </div>
-      <div aria-busy={busy} className={busy && result ? 'opacity-60' : ''}>
+      <div ref={results} tabIndex={-1} aria-busy={busy} className={`outline-none ${busy && result ? 'opacity-60' : ''}`}>
         {view.group && (
           <Link to={`?${writeView({ ...view, group: '' })}`} className="link mb-4 inline-block">Back to all groups</Link>
         )}

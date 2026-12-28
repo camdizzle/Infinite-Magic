@@ -34,11 +34,14 @@ async function* unzipped(source) {
 
 function savedVersion(path) {
   if (!existsSync(path)) return null;
-  const db = new DatabaseSync(path, { readOnly: true });
+  let db;
   try {
+    db = new DatabaseSync(path, { readOnly: true });
     return db.prepare("SELECT value FROM meta WHERE key = 'version'").get()?.value ?? null;
+  } catch {
+    return null; // Damaged: build a new one.
   } finally {
-    db.close();
+    db?.close();
   }
 }
 

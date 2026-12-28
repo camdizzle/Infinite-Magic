@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { getOwnedCombos, matchCards } from '../api.js';
 import Filters from '../components/Filters.jsx';
@@ -6,6 +6,7 @@ import Problem from '../components/Problem.jsx';
 import Results from '../components/Results.jsx';
 import { count } from '../format.js';
 import { joinPages, useCombos } from '../useCombos.js';
+import { useReveal } from '../useReveal.js';
 import { readView, writeView } from '../viewState.js';
 
 const SECTIONS = [
@@ -60,7 +61,7 @@ function CardList({ owned, onSave }) {
       </label>
       <div className="flex flex-wrap gap-3">
         <button type="submit" className="button" disabled={busy}>Save my cards</button>
-        {owned.length > 0 && <button type="button" className="button-quiet" onClick={clear}>Clear list</button>}
+        {owned.length > 0 && <button type="button" className="button-quiet" disabled={busy} onClick={clear}>Clear list</button>}
       </div>
       <div role="status" className="space-y-1">
         {owned.length > 0 && <p>{count(owned.length, 'card')} saved</p>}
@@ -87,6 +88,8 @@ function OwnedCombos({ owned }) {
   const view = readView(params, ids);
   const show = SECTIONS.find((s) => s.id === params.get('show'));
   const { pages, error, busy, more, retry } = useCombos(getOwnedCombos, view);
+  const results = useRef(null);
+  useReveal(results, `${view.group} ${show?.id}`);
   const sections = show && view.group ? [show] : SECTIONS;
 
   const change = (part) => {
@@ -98,7 +101,7 @@ function OwnedCombos({ owned }) {
   return (
     <div className="grid gap-8">
       <Filters view={view} onChange={change} sortable={false} wide />
-      <div aria-busy={busy} className={busy && pages.length ? 'opacity-60' : ''}>
+      <div ref={results} tabIndex={-1} aria-busy={busy} className={`outline-none ${busy && pages.length ? 'opacity-60' : ''}`}>
         {view.group && <Link to={`?${writeView({ ...view, group: '' })}`} className="link mb-4 inline-block">Back to all groups</Link>}
         {!pages.length && busy && <p className="py-6 text-lg">Loading combos</p>}
         {pages.length > 0 && sections.map((section) => {

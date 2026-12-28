@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { suggest } from '../api.js';
 
@@ -8,10 +8,13 @@ export default function SearchBox({ autoFocus = false }) {
   const [message, setMessage] = useState('');
   const [active, setActive] = useState(-1);
   const [open, setOpen] = useState(false);
+  // Enter pressed before the results for the current text arrived.
+  const waiting = useRef(false);
   const navigate = useNavigate();
   const id = useId();
 
   useEffect(() => {
+    waiting.current = false;
     setActive(-1);
     setMessage('');
     if (text.trim().length < 2) {
@@ -22,7 +25,12 @@ export default function SearchBox({ autoFocus = false }) {
     const timer = setTimeout(() => {
       suggest(text, controller.signal).then(
         (cards) => {
-          setFound(cards);
+          if (waiting.current && cards.length) {
+            choose(cards[0]);
+            return;
+          }
+          setActive(-1);
+          setFound({ text, cards });
           if (!cards.length) setMessage('No cards found');
         },
         (error) => {
@@ -39,7 +47,7 @@ export default function SearchBox({ autoFocus = false }) {
     };
   }, [text]);
 
-  const cards = found ?? [];
+  const cards = found?.cards ?? [];
   const showList = open && cards.length > 0;
 
   function choose(card) {
@@ -50,6 +58,11 @@ export default function SearchBox({ autoFocus = false }) {
 
   function onKeyDown(event) {
     if (event.key === 'Escape') setOpen(false);
+    if (event.key === 'Enter' && active < 0 && found?.text !== text) {
+      event.preventDefault();
+      waiting.current = true;
+      return;
+    }
     if (!cards.length) return;
     if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
       event.preventDefault();

@@ -28,3 +28,10 @@ test('matches names despite case, apostrophes, accents and missing back faces', 
 });
 test('matches double-faced names written with one slash', () =>
   assert.equal(store.matchNames(['Fable of the Mirror-Breaker / Reflection of Kiki-Jiki']).matched.length, 1));
+test('a hostile line cannot stall the server', () => {
+  const start = performance.now();
+  parseList(`a${' '.repeat(100000)}b\n${'(AB) '.repeat(20000)}`);
+  assert.ok(performance.now() - start < 200);
+});
+test('an overlong line is still reported, shortened', () =>
+  assert.equal(parseList('x'.repeat(5000))[0].length, 200));

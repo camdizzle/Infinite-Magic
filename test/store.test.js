@@ -120,6 +120,13 @@ test('owning a card needed twice covers both copies', () => {
   assert.equal(combo.missingPrice.toFixed(2), (price('Spellweaver Helix') + price('Coveted Prize')).toFixed(2));
 });
 
+test('cost to finish counts every copy still needed', () => {
+  const helix = oracleIdOf('Spellweaver Helix');
+  const [combo] = all(store, helix, { owned: [helix] });
+  const price = (name) => store.card(oracleIdOf(name)).price;
+  assert.equal(combo.missingPrice.toFixed(2), (2 * price("Dragon's Approach") + price('Coveted Prize')).toFixed(2));
+});
+
 test('pages do not overlap', () => {
   const ids = (offset) => groupPage(store, ALTAR, 'mana', { offset }).map((c) => c.id);
   assert.equal(ids(0).length, 20);

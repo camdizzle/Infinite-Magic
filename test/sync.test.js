@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { join } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
@@ -117,3 +117,11 @@ test('accepts downloads that arrive already unzipped', async () => {
 });
 test('rejects a download that is neither', () =>
   assert.rejects(sync({ dir: tempDir(), fetchImpl: fakeFetch({ variants: Buffer.from('<html>') }).fetchImpl, ...SMALL })));
+
+for (const [name, content] of [['an empty', ''], ['a damaged', 'not a database'.repeat(500)]]) {
+  test(`replaces ${name} database file`, async () => {
+    const dir = tempDir();
+    writeFileSync(join(dir, 'combos.db'), content);
+    assert.deepEqual(await sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL }), { updated: true });
+  });
+}

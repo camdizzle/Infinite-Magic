@@ -14,15 +14,18 @@ export function normalizeName(name) {
 
 const HEADING = /^(deck|commander|sideboard|maybeboard|companion):?$/i;
 
+const MAX_NAME = 200;
+
 // Turns a pasted deck list or collection into card names, one per line.
 export function parseList(text) {
   return text.split(/\r?\n/)
-    .map((line) => line.trim())
+    // Single spaces and a length limit keep the patterns below fast on any input.
+    .map((line) => line.replace(/\s+/g, ' ').trim().slice(0, MAX_NAME))
     .filter((line) => line && !/^(\/\/|#)/.test(line) && !HEADING.test(line))
     .map((line) => line
-      .replace(/^\d+x?\s+/i, '')
+      .replace(/^\d+x? /i, '')
       // "(C21) 263 *F*": set code, collector number and finish.
-      .replace(/\s+\([A-Z0-9]{2,6}\)(\s+\S+)*$/i, '')
+      .replace(/ \([A-Z0-9]{2,6}\)( \S+)*$/i, '')
       .trim())
     .filter(Boolean);
 }
