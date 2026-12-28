@@ -15,7 +15,7 @@ export default function Footer() {
           {updatedAt && ` Updated ${new Date(updatedAt).toLocaleDateString(undefined, { dateStyle: 'medium' })}.`}
         </p>
         <p>Prices are the cheapest listed paper printing and leave out shipping.</p>
-        <p>Unofficial fan content, not endorsed by Wizards of the Coast.</p>
+        <p>Unofficial fan content, not endorsed by Wizards of the Coast. Version {__APP_VERSION__}</p>
       </div>
     </footer>
   );
