@@ -17,3 +17,5 @@ export const suggest = (text, signal) => request(`/cards/suggest?q=${encodeURICo
 export const getCard = (id, signal) => request(`/cards/${encodeURIComponent(id)}`, { signal });
 export const getCombos = (id, view, signal) =>
   request(`/cards/${encodeURIComponent(id)}/combos`, { body: view, signal });
+export const matchCards = (text) => request('/cards/match', { body: { text } });
+export const getOwnedCombos = (view, signal) => request('/owned/combos', { body: view, signal });

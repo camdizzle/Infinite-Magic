@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { getCard, getCombos } from '../api.js';
 import CardImage from '../components/CardImage.jsx';
@@ -9,10 +9,11 @@ import { count, money } from '../format.js';
 import { joinPages, useCombos } from '../useCombos.js';
 import { readView, writeView } from '../viewState.js';
 
-export default function Card() {
+export default function Card({ owned }) {
   const { oracleId } = useParams();
   const [params, setParams] = useSearchParams();
-  const view = readView(params);
+  const ids = useMemo(() => owned.map((c) => c.oracleId), [owned]);
+  const view = readView(params, ids);
   const [card, setCard] = useState(null);
   const load = useCallback((v, signal) => getCombos(oracleId, v, signal), [oracleId]);
   const { pages, error, busy, more, retry } = useCombos(load, view);
@@ -55,7 +56,7 @@ export default function Card() {
             </div>
           </div>
         )}
-        {result?.unfilteredTotal > 0 && <Filters view={view} onChange={change} />}
+        {result?.unfilteredTotal > 0 && <Filters view={view} onChange={change} canFinish={owned.length > 0} />}
       </div>
       <div aria-busy={busy} className={busy && result ? 'opacity-60' : ''}>
         {view.group && (

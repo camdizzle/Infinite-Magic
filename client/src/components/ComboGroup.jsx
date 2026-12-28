@@ -3,12 +3,13 @@ import { count } from '../format.js';
 import ComboCard from './ComboCard.jsx';
 
 // `seeAll` is where the full group lives; left out when already there.
-export default function ComboGroup({ group, seeAll, onMore, busy }) {
+export default function ComboGroup({ group, id, nested, seeAll, onMore, busy }) {
+  const Heading = nested ? 'h3' : 'h2';
   const left = group.count - group.combos.length;
   return (
-    <section id={group.id} aria-labelledby={`${group.id}-title`} className="mb-12 scroll-mt-4">
+    <section id={id} aria-labelledby={`${id}-title`} className="mb-12 scroll-mt-4">
       <div className="mb-3 flex flex-wrap items-baseline gap-x-4">
-        <h2 id={`${group.id}-title`} className="text-3xl font-bold">{group.label}</h2>
+        <Heading id={`${id}-title`} className="text-3xl font-bold">{group.label}</Heading>
         <p className="text-muted">{count(group.count, 'combo')}</p>
         {seeAll && left > 0 && (
           <Link to={seeAll} className="link ml-auto">

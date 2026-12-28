@@ -28,6 +28,13 @@ function Piece({ piece }) {
     : <span className={box}>{text}</span>;
 }
 
+function ownedText(combo) {
+  const names = new Set(combo.cards.map((c) => c.oracleId)).size;
+  if (combo.ownedCount === names) return 'You own every named card';
+  const cost = combo.missingPrice === null ? 'cost to finish unknown' : `${money(combo.missingPrice)} to finish`;
+  return `You own ${combo.ownedCount} of ${names}, ${cost}`;
+}
+
 export default function ComboCard({ combo, groupId }) {
   // What this group is about leads; everything else the combo does follows.
   const main = combo.results.filter((r) => isInfinite(r) && groupOf(r) === groupId);
@@ -72,6 +79,10 @@ export default function ComboCard({ combo, groupId }) {
             : `Total from ${money(combo.price)}`}
           {combo.pieces.length > 0 && ', not counting open-ended cards'}
         </p>
+        {combo.ownedCount > 0 && <p className="font-bold text-owned">{ownedText(combo)}</p>}
+        {combo.ownedCount > 0 && combo.pieces.length > 0 && (
+          <p>Also needs: {combo.pieces.map(copies).join(', ')}</p>
+        )}
         <details>
           <summary className="link w-fit cursor-pointer">Setup and steps</summary>
           <div className="mt-3 max-w-prose space-y-3">
@@ -93,6 +104,7 @@ export default function ComboCard({ combo, groupId }) {
                 {copies(card)}<span className="sr-only"> on TCGplayer</span>
               </a>
               {card.price !== null && ` ${money(card.price)}${card.qty > 1 ? ' each' : ''}`}
+              {card.owned && <span className="font-bold text-owned"> owned</span>}
             </li>
           ))}
         </ul>

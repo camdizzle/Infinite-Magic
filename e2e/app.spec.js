@@ -113,3 +113,74 @@ test('fits a phone', async ({ page }) => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
   }
 });
+
+test.describe('my cards', () => {
+  const save = async (page, text) => {
+    await page.goto('/my-cards');
+    await page.getByRole('textbox', { name: 'Your cards, one per line' }).fill(text);
+    await page.getByRole('button', { name: 'Save my cards' }).click();
+  };
+
+  test('saves a list, lists unknown names and marks owned cards', async ({ page }) => {
+    await save(page, "1 Ashnod's Altar\nNot A Card");
+    await expect(page.getByText('1 card saved')).toBeVisible();
+    await expect(page.getByRole('list', { name: 'Names not found' })).toHaveText('Not A Card');
+    await page.goto(ALTAR);
+    await expect(combos(page).first()).toContainText(/You own 1 of \d/);
+    await page.getByRole('combobox', { name: 'Sort by' }).selectOption('Cheapest to finish');
+    await expect(page).toHaveURL(/sort=finish/);
+    expect(page.url()).not.toContain('owned');
+    await page.reload();
+    await expect(page.getByRole('combobox', { name: 'Sort by' })).toHaveValue('finish');
+  });
+
+  test('shows finished combos and those one card away', async ({ page }) => {
+    await save(page, 'Heliod, Sun-Crowned\nSpike Feeder');
+    const complete = page.getByRole('region', { name: 'You have every named card' });
+    const missing = page.getByRole('region', { name: 'Missing one card' });
+    await expect(complete.getByText('You own every named card').first()).toBeVisible();
+    await expect(missing.getByText(/\$[\d.]+ to finish/).first()).toBeVisible();
+  });
+
+  test('flags open-ended cards', async ({ page }) => {
+    await save(page, "Ashnod's Altar\nMikaeus, the Unhallowed");
+    await expect(page.getByRole('region', { name: 'You have every named card' })
+      .getByText('Also needs: Persist Creature').first()).toBeVisible();
+  });
+
+  test('see all stays in its section', async ({ page }) => {
+    await save(page, "Ashnod's Altar\nNim Deathmantle\nZulaport Cutthroat\nPitiless Plunderer");
+    const missing = page.getByRole('region', { name: 'Missing one card' });
+    const total = await missing.getByRole('link', { name: /^See all/ }).first().textContent();
+    await missing.getByRole('link', { name: /^See all/ }).first().click();
+    await expect(page.getByRole('region', { name: 'You have every named card' })).toBeHidden();
+    const expected = Math.min(20, Number(total.match(/\d+/)[0]));
+    await expect(combos(page)).toHaveCount(expected);
+  });
+
+  test('clearing the list removes it everywhere', async ({ page }) => {
+    await save(page, "Ashnod's Altar");
+    await page.getByRole('button', { name: 'Clear list' }).click();
+    await expect(page.getByText('1 card saved')).toBeHidden();
+    await page.goto(ALTAR);
+    await expect(combos(page).first()).toBeVisible();
+    await expect(page.getByText(/You own/)).toHaveCount(0);
+    await expect(page.getByRole('option', { name: 'Cheapest to finish' })).toHaveCount(0);
+  });
+
+  test('a list with no known names keeps the saved one', async ({ page }) => {
+    await save(page, "Ashnod's Altar");
+    await expect(page.getByText('1 card saved')).toBeVisible();
+    await save(page, 'Not A Card');
+    await expect(page.getByText('None of these names were found')).toBeVisible();
+    await page.reload();
+    await expect(page.getByText('1 card saved')).toBeVisible();
+  });
+
+  test('fits a phone', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 800 });
+    await save(page, 'Heliod, Sun-Crowned\nSpike Feeder');
+    await expect(combos(page).first()).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+  });
+});

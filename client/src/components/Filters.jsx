@@ -9,13 +9,14 @@ const capitalize = (word) => word[0].toUpperCase() + word.slice(1);
 const legend = 'mb-1.5 text-sm font-bold';
 const select = 'w-full rounded border border-ink/40 bg-white px-3 py-2';
 
-export default function Filters({ view, onChange }) {
+export default function Filters({ view, onChange, canFinish = false, sortable = true, wide = false }) {
+  const sorts = canFinish ? [...SORTS, ['finish', 'Cheapest to finish']] : SORTS;
   const toggleColor = (color) => onChange({
     colors: Object.keys(COLOR_NAMES)
       .filter((c) => view.colors.includes(c) !== (c === color)).join(''),
   });
   return (
-    <form aria-label="Filters" className="grid grid-cols-2 gap-x-6 gap-y-4 lg:grid-cols-1" onSubmit={(e) => e.preventDefault()}>
+    <form aria-label="Filters" className={`grid grid-cols-2 gap-x-6 gap-y-4 ${wide ? 'lg:grid-cols-[auto_12rem_10rem]' : 'lg:grid-cols-1'}`} onSubmit={(e) => e.preventDefault()}>
       <fieldset className="col-span-2 lg:col-span-1">
         <legend className={legend}>Fits in these colors</legend>
         <div className="flex gap-2">
@@ -51,12 +52,12 @@ export default function Filters({ view, onChange }) {
           {Object.keys(FORMATS).map((f) => <option key={f} value={f}>{capitalize(f)}</option>)}
         </select>
       </label>
-      <label className="block">
+      {sortable && <label className="block">
         <span className={`${legend} block`}>Sort by</span>
         <select className={select} value={view.sort} onChange={(e) => onChange({ sort: e.target.value })}>
-          {SORTS.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+          {sorts.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
         </select>
-      </label>
+      </label>}
     </form>
   );
 }
