@@ -67,8 +67,8 @@ them. After changing anything in `client`, run `npm run build` and commit `dist`
 After each merge to `main`, GitHub runs the tests and then tells Plesk to pull and
 publish. This needs the Git deploy mode set to **Automatic**, with an additional
 deploy action that runs `npm install --omit=dev` and touches `tmp/restart.txt`. If
-the repository is added to Plesk again, its webhook link changes: update
-`DEPLOY_URL` in `.github/workflows/test.yml`.
+the repository is added to Plesk again, its webhook link changes: update the
+`PLESK_DEPLOY_URL` secret in GitHub. Keep that link private.
 
 To update by hand: pull in **Git**, click **NPM install**, then **Restart App**.
 

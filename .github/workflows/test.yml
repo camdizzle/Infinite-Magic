@@ -66,21 +66,35 @@ jobs:
     concurrency: deploy
     env:
       SITE: https://infinitemagic.camwow.tv
-      # Tells Plesk to pull main and publish it. It cannot publish anything else.
-      DEPLOY_URL: https://camwow.tv:8443/modules/git/public/web-hook.php?uuid=2f8157b5-e782-7ae1-e01d-8d1a067f7f19
+      # Tells Plesk to pull main and publish it. Kept as a repository secret.
+      DEPLOY_URL: ${{ secrets.PLESK_DEPLOY_URL }}
     steps:
       - uses: actions/checkout@v5
       - name: Ask Plesk to pull and publish
-        run: curl --fail --show-error --silent --max-time 60 --request POST "$DEPLOY_URL"
-      - name: Wait for the live site to show this version
+        run: |
+          if [ -z "$DEPLOY_URL" ]; then
+            echo "::error::Save the Plesk webhook link as a repository secret named PLESK_DEPLOY_URL."
+            exit 1
+          fi
+          started() { curl --silent --max-time 10 "$SITE/api/status" | jq -r '.startedAt // empty' 2>/dev/null || true; }
+          echo "BEFORE=$(started)" >> "$GITHUB_ENV"
+          curl --fail --show-error --silent --max-time 60 --output /dev/null --request POST "$DEPLOY_URL"
+      - name: Wait for the live site to show this version and restart
         run: |
           script=$(grep -o 'assets/index-[^"]*\.js' dist/index.html)
+          pages=old
           for attempt in $(seq 18); do
-            if curl --silent --max-time 10 "$SITE/" | grep -qF "$script"; then
-              echo "The new pages are live."
+            curl --silent --max-time 10 "$SITE/" | grep -qF "$script" && pages=new
+            now=$(curl --silent --max-time 10 "$SITE/api/status" | jq -r '.startedAt // empty' 2>/dev/null || true)
+            if [ "$pages" = new ] && [ -n "$now" ] && [ "$now" != "$BEFORE" ]; then
+              echo "The new pages are live and the app has restarted."
               exit 0
             fi
             sleep 10
           done
-          echo "::error::Plesk was told to deploy, but the live site still shows the old pages."
+          if [ "$pages" = old ]; then
+            echo "::error::Plesk was told to deploy, but the live site still shows the old pages."
+          else
+            echo "::error::The new pages are live, but the app did not restart. Check the deploy command in Plesk."
+          fi
           exit 1
