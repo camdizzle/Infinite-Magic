@@ -10,6 +10,7 @@ const { version } = JSON.parse(readFileSync(new URL('../package.json', import.me
 const HEADERS = { 'User-Agent': `infinite-magic/${version}`, Accept: '*/*' };
 const COMBOS_URL = 'https://json.commanderspellbook.com/variants.json.gz';
 const CARDS_INFO_URL = 'https://api.scryfall.com/bulk-data/default-cards';
+const SQLITE_BUSY = 5;
 const DOWNLOAD_TIMEOUT_MS = 10 * 60 * 1000;
 
 // Raise this when the tables change, so saved databases are rebuilt.
@@ -32,12 +33,13 @@ async function* unzipped(source) {
   yield* isGzip ? pipeline(Readable.from(all), createGunzip(), () => {}) : all;
 }
 
-function savedVersion(path) {
+// Reads one value about a saved database, or null if there is no usable one.
+export function readMeta(path, key) {
   if (!existsSync(path)) return null;
   let db;
   try {
     db = new DatabaseSync(path, { readOnly: true });
-    return db.prepare("SELECT value FROM meta WHERE key = 'version'").get()?.value ?? null;
+    return db.prepare('SELECT value FROM meta WHERE key = ?').get(key)?.value ?? null;
   } catch {
     return null; // Damaged: build a new one.
   } finally {
@@ -45,8 +47,34 @@ function savedVersion(path) {
   }
 }
 
+// Hosts such as Plesk can run several copies of the app. The lock is a database
+// transaction because the system releases it even if the process is killed.
+function takeLock(path) {
+  const lock = new DatabaseSync(path);
+  try {
+    lock.exec('BEGIN EXCLUSIVE');
+    return lock;
+  } catch (error) {
+    lock.close();
+    if (error.errcode === SQLITE_BUSY) return null;
+    throw error;
+  }
+}
+
+// Updates the database in `dir`, unless another process is already doing so.
+export async function sync(options) {
+  mkdirSync(options.dir, { recursive: true });
+  const lock = takeLock(join(options.dir, 'update.lock'));
+  if (!lock) return { updated: false, busy: true };
+  try {
+    return { updated: await update(options), busy: false };
+  } finally {
+    lock.close();
+  }
+}
+
 // Replaces <dir>/combos.db only once a complete new copy has been checked.
-export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCards = 20000 }) {
+async function update({ dir, fetchImpl = fetch, minCombos = 100000, minCards = 20000 }) {
   const request = async (url, options = {}) => {
     const response = await fetchImpl(url, {
       ...options, headers: HEADERS, signal: AbortSignal.timeout(DOWNLOAD_TIMEOUT_MS),
@@ -58,14 +86,13 @@ export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCard
     yield* unzipped(Readable.fromWeb((await request(url)).body));
   };
 
-  mkdirSync(dir, { recursive: true });
   const live = join(dir, DB_FILE);
   const temp = `${live}.tmp`;
 
   const etag = (await request(COMBOS_URL, { method: 'HEAD' })).headers.get('etag');
   const cardsUrl = (await (await request(CARDS_INFO_URL)).json()).jsonl_download_uri;
   const wanted = `${SCHEMA_VERSION} ${etag} ${cardsUrl}`;
-  if (etag && savedVersion(live) === wanted) return { updated: false };
+  if (etag && readMeta(live, 'version') === wanted) return false;
 
   rmSync(temp, { force: true });
   try {
@@ -77,7 +104,7 @@ export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCard
     if (counts.combos < minCombos) throw new Error(`only ${counts.combos} combos found`);
     if (counts.cards < minCards) throw new Error(`only ${counts.cards} cards found`);
     renameSync(temp, live);
-    return { updated: true };
+    return true;
   } finally {
     rmSync(temp, { force: true });
   }
@@ -85,9 +112,10 @@ export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCard
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
-    const { updated } = await sync({ dir: process.env.DATA_DIR || 'data' });
-    process.send?.({ updated }); // Tells the server whether to reload.
-    console.log(updated ? 'Combo data updated' : 'Combo data already up to date');
+    const { updated, busy } = await sync({ dir: process.env.DATA_DIR || 'data' });
+    if (process.connected) process.send({ busy }); // Tells the server when to look again.
+    if (busy) console.log('Combo data is being updated by another copy of the app');
+    else console.log(updated ? 'Combo data updated' : 'Combo data already up to date');
   } catch (error) {
     console.error(`Could not update combo data: ${error.cause?.message ?? error.message}`);
     process.exitCode = 1;

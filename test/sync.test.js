@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
+import { spawn } from 'node:child_process';
+import { once } from 'node:events';
 import { join } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { buildDb } from '../server/buildDb.js';
@@ -77,16 +79,44 @@ test('normalizes names', () => {
 test('first sync creates the database and identifies itself', async () => {
   const dir = tempDir();
   const { fetchImpl, calls } = fakeFetch();
-  assert.deepEqual(await sync({ dir, fetchImpl, ...SMALL }), { updated: true });
-  assert.deepEqual(readdirSync(dir), ['combos.db']);
+  assert.deepEqual(await sync({ dir, fetchImpl, ...SMALL }), { updated: true, busy: false });
+  assert.deepEqual(readdirSync(dir), ['combos.db', 'update.lock']);
   for (const call of calls) assert.match(call.headers['User-Agent'], /^infinite-magic\/\d+\.\d+\.\d+$/);
 });
 
 test('unchanged files skip the rebuild', async () => {
   const dir = tempDir();
   await sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL });
-  assert.deepEqual(await sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL }), { updated: false });
-  assert.deepEqual(await sync({ dir, fetchImpl: fakeFetch({ etag: '"v2"' }).fetchImpl, ...SMALL }), { updated: true });
+  assert.deepEqual(await sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL }), { updated: false, busy: false });
+  assert.deepEqual(await sync({ dir, fetchImpl: fakeFetch({ etag: '"v2"' }).fetchImpl, ...SMALL }), { updated: true, busy: false });
+});
+
+test('only one update runs at a time', async () => {
+  const dir = tempDir();
+  const results = await Promise.all([
+    sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL }),
+    sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL }),
+  ]);
+  assert.deepEqual(results, [{ updated: true, busy: false }, { updated: false, busy: true }]);
+  assert.equal((await sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL })).busy, false);
+});
+test('a killed update does not block the next one', async () => {
+  const dir = tempDir();
+  const child = spawn(process.execPath, ['--input-type=module', '-e', `
+    import { sync } from ${JSON.stringify(new URL('../server/sync.js', import.meta.url).href)};
+    const busy = new Promise(() => {});
+    setInterval(() => {}, 1000);
+    sync({ dir: ${JSON.stringify(dir)}, fetchImpl: () => { console.log('started'); return busy; } });
+  `]);
+  const exited = once(child, 'exit');
+  try {
+    await once(child.stdout, 'data');
+    assert.equal((await sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL })).busy, true);
+  } finally {
+    child.kill('SIGKILL');
+    await exited;
+  }
+  assert.deepEqual(await sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL }), { updated: true, busy: false });
 });
 
 const bad = {
@@ -104,7 +134,7 @@ for (const [name, options] of Object.entries(bad)) {
     const before = readFileSync(join(dir, 'combos.db'));
     await assert.rejects(sync({ dir, fetchImpl: fakeFetch({ etag: '"v2"', ...options }).fetchImpl, ...SMALL }));
     assert.ok(before.equals(readFileSync(join(dir, 'combos.db'))));
-    assert.deepEqual(readdirSync(dir), ['combos.db']);
+    assert.deepEqual(readdirSync(dir), ['combos.db', 'update.lock']);
   });
 }
 
@@ -113,7 +143,7 @@ for (const [name, options] of Object.entries(bad)) {
 test('accepts downloads that arrive already unzipped', async () => {
   const dir = tempDir();
   const { fetchImpl } = fakeFetch({ variants: VARIANTS, cards: CARDS });
-  assert.deepEqual(await sync({ dir, fetchImpl, ...SMALL }), { updated: true });
+  assert.deepEqual(await sync({ dir, fetchImpl, ...SMALL }), { updated: true, busy: false });
 });
 test('rejects a download that is neither', () =>
   assert.rejects(sync({ dir: tempDir(), fetchImpl: fakeFetch({ variants: Buffer.from('<html>') }).fetchImpl, ...SMALL })));
@@ -122,6 +152,6 @@ for (const [name, content] of [['an empty', ''], ['a damaged', 'not a database'.
   test(`replaces ${name} database file`, async () => {
     const dir = tempDir();
     writeFileSync(join(dir, 'combos.db'), content);
-    assert.deepEqual(await sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL }), { updated: true });
+    assert.deepEqual(await sync({ dir, fetchImpl: fakeFetch().fetchImpl, ...SMALL }), { updated: true, busy: false });
   });
 }
