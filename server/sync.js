@@ -12,6 +12,9 @@ const COMBOS_URL = 'https://json.commanderspellbook.com/variants.json.gz';
 const CARDS_INFO_URL = 'https://api.scryfall.com/bulk-data/default-cards';
 const DOWNLOAD_TIMEOUT_MS = 10 * 60 * 1000;
 
+// Raise this when the tables change, so saved databases are rebuilt.
+const SCHEMA_VERSION = 1;
+
 export const DB_FILE = 'combos.db';
 
 // Commander Spellbook marks its .gz file as compressed for transfer, so fetch has
@@ -58,7 +61,7 @@ export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCard
 
   const etag = (await request(COMBOS_URL, { method: 'HEAD' })).headers.get('etag');
   const cardsUrl = (await (await request(CARDS_INFO_URL)).json()).jsonl_download_uri;
-  const wanted = `${etag} ${cardsUrl}`;
+  const wanted = `${SCHEMA_VERSION} ${etag} ${cardsUrl}`;
   if (etag && savedVersion(live) === wanted) return { updated: false };
 
   rmSync(temp, { force: true });
@@ -78,6 +81,11 @@ export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCard
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const { updated } = await sync({ dir: process.env.DATA_DIR || 'data' });
-  console.log(updated ? 'Combo data updated' : 'Combo data already up to date');
+  try {
+    const { updated } = await sync({ dir: process.env.DATA_DIR || 'data' });
+    console.log(updated ? 'Combo data updated' : 'Combo data already up to date');
+  } catch (error) {
+    console.error(`Could not update combo data: ${error.cause?.message ?? error.message}`);
+    process.exitCode = 1;
+  }
 }
