@@ -52,3 +52,16 @@ export async function* streamArray(readable, key) {
   }
   throw new Error(found ? 'truncated' : 'missing array');
 }
+
+// Yields one parsed object per non-empty line.
+export async function* streamLines(readable) {
+  const decoder = new TextDecoder();
+  let rest = '';
+  for await (const chunk of readable) {
+    const lines = (rest + decoder.decode(chunk, { stream: true })).split('\n');
+    rest = lines.pop();
+    for (const line of lines) if (line.trim()) yield JSON.parse(line);
+  }
+  rest += decoder.decode();
+  if (rest.trim()) yield JSON.parse(rest);
+}
