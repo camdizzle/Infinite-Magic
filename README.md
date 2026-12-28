@@ -32,6 +32,9 @@ data is loading.
 
 Behind a proxy, also set `NODE_USE_ENV_PROXY=1`.
 
+GitHub runs both sets of tests on every pull request, and checks that `dist`
+matches the source.
+
 ## Hosting
 
 It needs a server that stays running, about 700 MB of free disk and 512 MB of
