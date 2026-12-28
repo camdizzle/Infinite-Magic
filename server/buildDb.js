@@ -1,13 +1,8 @@
 import { DatabaseSync } from 'node:sqlite';
-import { GROUPS, groupsForCombo, isInfinite } from './groups.js';
+import { GROUP_BITS, groupsForCombo, isInfinite } from './groups.js';
 import { streamArray, streamLines } from './jsonStream.js';
 import { normalizeName } from './names.js';
-
-export const COLORS = { W: 1, U: 2, B: 4, R: 8, G: 16 };
-export const FORMATS = {
-  commander: 1, modern: 2, pioneer: 4, legacy: 8, vintage: 16, pauper: 32, standard: 64,
-};
-export const GROUP_BITS = Object.fromEntries(GROUPS.map((g, i) => [g.id, 1 << i]));
+import { COLORS, FORMATS } from './view.js';
 
 const SCHEMA = `
   PRAGMA journal_mode = OFF;

@@ -1,7 +1,7 @@
 import { join } from 'node:path';
 import express from 'express';
 import { parseList } from './names.js';
-import { parseView } from './store.js';
+import { parseView } from './view.js';
 
 const MAX_CARDS = 5000;
 

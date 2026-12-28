@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { join } from 'node:path';
 import { buildDb } from '../server/buildDb.js';
-import { openStore, parseView } from '../server/store.js';
+import { openStore } from '../server/store.js';
+import { parseView } from '../server/view.js';
 import { CARDS, oracleIdOf, streams, tempDir, variants } from './helpers.js';
 
 async function build(input) {

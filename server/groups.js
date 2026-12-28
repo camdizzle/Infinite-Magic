@@ -13,6 +13,8 @@ export const GROUPS = [
   { id: 'other', label: 'Everything else' },
 ];
 
+export const GROUP_BITS = Object.fromEntries(GROUPS.map((g, i) => [g.id, 1 << i]));
+
 // First match wins, so the order here differs from the display order.
 const RULES = [
   ['mana', /\bmana\b/i],
