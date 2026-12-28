@@ -86,6 +86,7 @@ export async function sync({ dir, fetchImpl = fetch, minCombos = 100000, minCard
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
     const { updated } = await sync({ dir: process.env.DATA_DIR || 'data' });
+    process.send?.({ updated }); // Tells the server whether to reload.
     console.log(updated ? 'Combo data updated' : 'Combo data already up to date');
   } catch (error) {
     console.error(`Could not update combo data: ${error.cause?.message ?? error.message}`);

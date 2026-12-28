@@ -59,5 +59,11 @@ export function createApp({ getStore, distDir }) {
   app.use('/api', api);
   app.use(express.static(distDir));
   app.get('*', (req, res) => res.sendFile(join(distDir, 'index.html')));
+  // Without this, Express answers a malformed address with a stack trace.
+  app.use((error, req, res, next) => {
+    const status = error.status ?? 500;
+    if (status >= 500) console.error(`${req.method} ${req.path}: ${error.message}`);
+    res.status(status).type('text').send(status >= 500 ? 'Something went wrong' : 'This address is not valid');
+  });
   return app;
 }

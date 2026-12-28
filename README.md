@@ -38,6 +38,7 @@ It needs a server that stays running, about 700 MB of free disk and 512 MB of
 memory. The database is about 300 MB, and each daily update builds a new copy
 before replacing the old one. Run a single copy of the app per data folder.
 Static-only hosting will not work.
+The app pauses for about two seconds when it loads new data, once a day.
 
 If an update fails, the previous data stays in use and it tries again in an hour.
 

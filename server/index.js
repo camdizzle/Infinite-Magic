@@ -15,8 +15,10 @@ function runSync() {
     const child = fork(fileURLToPath(new URL('./sync.js', import.meta.url)), {
       env: { ...process.env, DATA_DIR: dir },
     });
+    let result;
+    child.on('message', (message) => { result = message; });
     child.on('error', fail);
-    child.on('exit', (code) => (code === 0 ? done() : fail(new Error('see the message above'))));
+    child.on('exit', (code) => (code === 0 ? done(result) : fail(new Error('see the message above'))));
   });
 }
 

@@ -1,6 +1,7 @@
 import { DatabaseSync } from 'node:sqlite';
 import { GROUPS, GROUP_BITS } from './groups.js';
 import { normalizeName } from './names.js';
+import { createOwnedIndex } from './ownedIndex.js';
 import { COLORS, FORMATS } from './view.js';
 
 const PAGE_SIZE = 20;
@@ -63,16 +64,14 @@ export function openStore(path) {
       SELECT ${ROW}, 0 AS owned_count, c.price AS missing_price
       FROM combo_card cc JOIN combo c ON c.id = cc.combo_id WHERE cc.oracle_id = ?`),
     forCardOwned: db.prepare(withOwned('SELECT combo_id FROM combo_card WHERE oracle_id = :card')),
-    almostOwned: db.prepare(withOwned(`
-      SELECT u.combo_id FROM owned JOIN combo_card u ON u.oracle_id = owned.id
-      JOIN combo x ON x.id = u.combo_id
-      GROUP BY u.combo_id HAVING COUNT(*) >= x.card_count - 1`)),
     byName: db.prepare(`
       SELECT k.oracle_id AS oracleId, k.name FROM card_name n JOIN card k ON k.oracle_id = n.oracle_id
       WHERE n.norm = ?
       ORDER BY (SELECT COUNT(*) FROM combo_card cc WHERE cc.oracle_id = k.oracle_id) DESC LIMIT 1`),
     meta: db.prepare('SELECT value FROM meta WHERE key = ?'),
   };
+
+  const almostOwned = createOwnedIndex(db, ROW);
 
   function toCard(oracleId, fallbackName) {
     const row = sql.card.get(oracleId);
@@ -140,7 +139,7 @@ export function openStore(path) {
       return toResult(rows, view);
     },
     ownedCombos(view) {
-      const rows = sql.almostOwned.all({ owned: JSON.stringify(view.owned) });
+      const rows = almostOwned(view.owned);
       return {
         complete: toResult(rows.filter((r) => r.owned_count === r.card_count), view, 'finish'),
         missingOne: toResult(rows.filter((r) => r.owned_count === r.card_count - 1), view, 'finish'),
