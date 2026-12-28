@@ -64,7 +64,13 @@ them. After changing anything in `client`, run `npm run build` and commit `dist`
 4. Click **NPM install**, then **Restart App**.
 5. Open the site. It says the data is loading for the first minute or so.
 
-To update later: pull in **Git**, click **NPM install**, then **Restart App**.
+After each merge to `main`, GitHub runs the tests and then tells Plesk to pull and
+publish. This needs the Git deploy mode set to **Automatic**, with an additional
+deploy action that runs `npm install --omit=dev` and touches `tmp/restart.txt`. If
+the repository is added to Plesk again, its webhook link changes: update
+`DEPLOY_URL` in `.github/workflows/test.yml`.
+
+To update by hand: pull in **Git**, click **NPM install**, then **Restart App**.
 
 Plesk may stop the app when nobody is using it. The next visitor then waits a few
 seconds, and the data is updated when the app starts again.
